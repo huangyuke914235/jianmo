@@ -1,0 +1,52 @@
+{
+  "region": "LH",
+  "target_county": "射阳县",
+  "total_bfp": 65653,
+  "target_bfp": 28571,
+  "neighbor_bfp": 37082,
+  "target_pct": 43.52,
+  "village_hull_bfp": 12545,
+  "by_county": {
+    "射阳县": {
+      "total": 28571,
+      "visible": 28532,
+      "hold": 39,
+      "pct": 43.52,
+      "area_sum_m2": 7536274.0,
+      "median_height_m": 5.5,
+      "grades": {
+        "0": 898,
+        "1": 17348,
+        "2": 10286
+      },
+      "shapes": {
+        "flat_proxy": 23958,
+        "gable": 3992,
+        "low_gable": 582
+      },
+      "supp": 210,
+      "gap": 219
+    },
+    "滨海县": {
+      "total": 37082,
+      "visible": 37049,
+      "hold": 33,
+      "pct": 56.48,
+      "area_sum_m2": 6412345.8,
+      "median_height_m": 5.65,
+      "grades": {
+        "0": 1188,
+        "1": 27703,
+        "2": 8158
+      },
+      "shapes": {
+        "flat_proxy": 32539,
+        "gable": 3963,
+        "low_gable": 547
+      },
+      "supp": 442,
+      "gap": 446
+    }
+  },
+  "note": "分县统计基于阿里云 DataV 公开县界；临海镇正式镇界与南小吾村正式村界未从公开渠道取得，20村居凸包仅作近似覆盖参考。"
+}
