@@ -1,27 +1,33 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>临海镇与南小吾村 · 多源三维重建演示</title>
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>田野图册 · 临海镇与南小吾村</title>
 <style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#eef2eb;color:#233d34;
-font:15px/1.7 "Microsoft YaHei","PingFang SC",system-ui,sans-serif;display:flex;align-items:center;justify-content:center;padding:24px}
-.card{background:#fffdf8;border:1px solid #dde6da;border-radius:16px;box-shadow:0 8px 32px #163b2920;
-max-width:740px;padding:36px 40px}h1{font-size:25px;margin:0 0 6px;color:#154f42}
-.sub{color:#6b7d70;font-size:13px;margin-bottom:22px}
-a.big{display:block;background:#185342;color:#fff;text-decoration:none;padding:15px 20px;border-radius:10px;
-font-size:16px;font-weight:600;margin:14px 0;transition:.2s}
-a.big:hover{background:#206f58;transform:translateY(-1px)}
-a.big small{display:block;font-weight:400;opacity:.82;font-size:12px;margin-top:3px}
-.note{font-size:12px;color:#8a633b;background:#fbf3e6;border-left:3px solid #c99a52;padding:10px 14px;border-radius:6px;margin-top:22px}
-ul{font-size:13px;color:#4c5c50;padding-left:20px}li{margin:4px 0}
-</style></head><body><div class="card">
-<h1>临海镇与南小吾村 · 多源三维重建</h1>
-<div class="sub">本地研究演示版 · 含 1 km² 高清正射贴片（不可再分发） · 2026-12-19</div>
-<a class="big" href="preview/index.html">打开交互式三维预览 ↗
-<small>核心区优先秒开 + 外围后台补载 · 分县边界叠加 · 1 km² 样区质检</small></a>
-<ul>
-<li>规模：临海镇检索窗 65,653 体块（射阳县内 28,571 / 滨海县过渡带 37,082）；南小吾村 10,035 体块（100% 晋州市内）</li>
-<li>精修：1 km² 样区无阴影标准色板归位（保留原始字段可回退）；3D 县界叠加与邻县过渡带一键过滤</li>
-<li>局限：无连续街景，高度为遥感估算、立面为示意；正式镇界/村界未公开取得，不可作工程或产权依据</li>
-</ul>
-<div class="note">合规提示：当前为本地研究演示版，含 Esri / Vantor 商业影像的派生贴片与样图，仅限本地/教学演示，请勿公开再分发。</div>
-</div></body></html>
+*{box-sizing:border-box}body{margin:0;color:#17372d;background:#f5f5ee;font:15px/1.7 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1152px,92%);margin:auto}header,footer,.end,.title{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{height:76px;border-bottom:1px solid #cbd6c9}header b{font-size:19px;letter-spacing:2px;display:flex;align-items:center;gap:10px}
+a{color:inherit;text-decoration:none}header a,footer a{color:#346751;font-weight:600}h1{font-size:clamp(26px,4vw,42px);line-height:1.25;letter-spacing:.02em;margin:36px 0 10px}
+p{margin:0;color:#586d60}section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:28px 0}
+article{border-radius:17px;border:1px solid #d5ded3;background:#fffffc;overflow:hidden;box-shadow:0 8px 25px #394c3410}
+figure{margin:0;aspect-ratio:1.96;position:relative;overflow:hidden;background:#cfd8cc}
+figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}a:hover img{transform:scale(1.035)}
+figcaption{position:absolute;bottom:12px;left:16px;font-size:11px;letter-spacing:.05em;color:white;background:#1b362dbd;border-radius:5px;padding:3px 9px}
+.block{padding:20px 23px}.title{align-items:end;margin-bottom:15px}h2{font-size:26px;letter-spacing:1px;margin:2px 0 0;line-height:1.4}
+small,footer{font-size:13px;color:#63756b}.tag{font:bold 14px system-ui;border-radius:7px;padding:12px 16px;background:#14533f;color:white;white-space:nowrap}
+a:hover .tag{background:#266b4c}.end{border-top:1px solid #e6ece1;padding:14px 0 0;color:#375747;font-size:14px}
+.end a:hover,header a:hover,footer a:hover{text-decoration:underline}footer{border-top:1px solid #d4decf;margin:34px auto 18px;padding-top:16px}
+footer a{white-space:nowrap}a:focus-visible{outline:3px solid #d89237;outline-offset:-3px}
+@media(max-width:840px){section{grid-template-columns:1fr}main{max-width:590px}h1{margin-top:24px}header{height:62px}footer{flex-wrap:wrap}.block{padding:16px}.tag{padding:11px;font-size:13px}.end,small{font-size:12px}}
+</style></head><body>
+<main><header><b><svg width="34" height="34" viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#154f42"/><path d="M5 18 21 9 37 18 21 27Z" fill="#c7ddab"/><path d="M6 23 21 31 36 23M8 29 21 36 34 29" stroke="#fff8da" stroke-width="2.1" fill="none"/><path d="M11 14 27 23M17 11 33 20" stroke="#154f42" stroke-width="2"/></svg>田野图册</b><a href="sources.html">数据与精度 ↗</a></header>
+<h1>临海镇与南小吾村的三维地图</h1>
+<p>从镇村全景走近一栋房屋。可切换两期卫星影像、查看地表分类，或按编号核对建筑轮廓和估算高度。</p>
+<section>
+<article><a href="preview/?site=LH"><figure><img src="preview/模型/LH.png?v=4" alt="临海镇河道两岸与桥梁的三维渲染"><figcaption>01　河道与桥头 · Blender 渲染</figcaption></figure><div class="block"><div class="title"><div><small>江苏 · 盐城 · 射阳县</small><h2>临海镇</h2></div><span class="tag">进入全镇模型 ↗</span></div>
+<p>221.50 km²　·　18,923 个可见体块</p></div></a><div class="block" style="padding-top:0"><div class="end"><a href="preview/模型/LH_范围内建筑.glb" download>下载建筑 GLB · 16.4 MiB</a><a href="preview/数据/LH_公开核查.csv" download>逐栋核查表 ↓</a></div></div></article>
+<article><a href="preview/?site=NX"><figure><img src="preview/模型/NX.png?v=4" alt="南小吾村主街、树冠和院落的三维渲染"><figcaption>02　主街与院落 · Blender 渲染</figcaption></figure><div class="block"><div class="title"><div><small>河北 · 石家庄 · 晋州市东里庄镇</small><h2>南小吾村</h2></div><span class="tag">进入全村模型 ↗</span></div>
+<p>5.34 km²　·　2,015 个可见体块</p></div></a><div class="block" style="padding-top:0"><div class="end"><a href="preview/模型/NX_范围内建筑.glb" download>下载建筑 GLB · 1.8 MiB</a><a href="preview/数据/NX_公开核查.csv" download>逐栋核查表 ↓</a></div></div></article>
+</section>
+<p>进入后点「全镇」或「全村」可只看目标范围。下载文件包含建筑主体和屋顶。立面、门窗与院落为推演，参考范围和估高仅供非商业研究。</p>
+<footer><span>© OpenStreetMap contributors · Overture · Copernicus · ESA WorldCover · 3D-GloBFP · GBA · CNBH · CBRA · Meta/WRI</span><a href="sources.html">来源与使用条件 ↗</a></footer>
+</main></body></html>

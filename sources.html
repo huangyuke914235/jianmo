@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>田野图册 · 数据与精度</title><link rel="icon" href="data:,">
+<style>body{font:16px/1.8 system-ui,"Microsoft YaHei",sans-serif;color:#294537;background:#f7f7f1;margin:0 auto;padding:30px 6vw 70px;max-width:860px}a{color:#12644f;text-underline-offset:4px}h1,h2{line-height:1.35;color:#124437}h1{font-size:32px;margin:34px 0 14px}h2{font-size:22px;margin-top:36px}section{background:white;border:1px solid #dbe5d8;border-radius:14px;padding:12px 24px}table{width:100%;border-collapse:collapse}th,td{text-align:right;border-bottom:1px solid #dce4dc;padding:8px 3px}th:first-child,td:first-child{text-align:left}small{display:block;font:13px/1.6 system-ui;color:#586d60;margin-top:8px}li{margin-bottom:14px}ul{padding-left:20px}</style>
+</head><body><nav><a href="index.html">← 田野图册</a>　　 <a href="preview/?site=LH">临海镇</a>　 <a href="preview/?site=NX">南小吾村</a></nav>
+<h1>数据与精度</h1>
+<p>两个场景均为非商业研究演示。不同年份的遥感估值、建筑轮廓和地表分类可能不一致。模型未使用连续街景或现场实测立面，不能作为确权、规划审批、房屋普查或工程测量依据。</p>
+<section><table><thead><tr><th>参考范围</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>
+<tr><td>面积（km²）</td><td>221.50</td><td>5.34</td></tr>
+<tr><td>基准记录</td><td>18,785</td><td>1,738</td></tr>
+<tr><td>默认隐藏</td><td>25</td><td>8</td></tr>
+<tr><td>补充体块</td><td>163</td><td>285</td></tr>
+<tr><td>可见体块</td><th>18,923</th><th>2,015</th></tr>
+<tr><td>几何待核</td><td>54</td><td>1</td></tr>
+<tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
+</tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表和 GLB 只含目标范围内可见项。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2>怎样核对一栋建筑</h2>
+<p>下载首页的逐栋核查表，在三维预览左侧输入模型编号。临海镇的 136486 和 136489 有局部交叠。可点「几何复核」查看这些记录及与道路或水系轴线交叉的轮廓。资料分歧暂时保留。选择「逐栋对照」后，点底图日期可对照两期影像，按左右键切换轮廓。</p>
+<p>高度以米为单位。优先使用建筑基准值或可用来源组合。原取三源中位数的记录中，如果最近两源相差不超过 1.5 米、离群间隔至少 5 米且总极差超过 6 米，则改用最近两源的均值。基准体块有效来源极差超过 4 米时标为待查。补充模型使用有效栅格估高或邻近估值。估高相近也不能证明绝对高度准确。</p>
+<p>建筑 GLB 由 Blender 导出，以米为单位，只有主体和屋顶。双坡顶、屋脊、色板、门窗、院墙及桥栏均为推演。对应的模型原点分别在 UTM 51N（244372.35，3764640.66）和 50N（331286.30，4201433.72）。垂直坐标以平滑后的中心地形为零。WebGL 逐步载入外围，底图或树冠可能稍晚出现。</p>
+<h2>空间范围</h2>
+<p>村居分组与简化参考线参考 <a href="https://github.com/thedavidweng/china-village-boundaries/releases/tag/v2026.06">china-village-boundaries v2026.06</a>。整理者以 CC0 提供整理工作，原始资料权属和精度未核准。临海镇按编码前缀 320924101 合并 20 个村居。另六个社区只作橙线对照。南小吾村采用 130183009010。东里庄镇其余区域只作背景，未建全镇。县界另参考 DataV，数据间可能有差异。正式范围应以主管部门发布为准。</p>
+<h2>数据来源与使用条件</h2>
+<ul>
+<li>基准来自 Che 等的 <a href="https://zenodo.org/records/15487037">3D-GloBFP</a>。<a href="https://zenodo.org/records/7923866">CNBH 10 m</a> 用于对照估高，<a href="https://zenodo.org/records/7861676">CBRA 2021</a> 用于屋面覆盖检查。上述数据经裁切、匹配或统计，原始资料见各记录，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</li>
+<li>局部高度取自 Zhu, X. X., Chen, S., Zhang, F., Shi, Y. &amp; Wang, Y. (2025), <a href="https://doi.org/10.5194/essd-17-6647-2025">GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models</a>, Earth System Science Data, 17, 6647–6668。使用 GBA.Height 裁切、统计并与其他估值融合，覆盖不完整。遵守 <a href="https://tubvsig-so2sat-vm1.srv.mwn.de/terms_of_use.html">GBA 条款</a>及 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，含此估值的成果仅供非商业使用。</li>
+<li>路网、河道、桥梁和补充轮廓来自 <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a>。含 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> 数据及 <a href="https://zenodo.org/records/8174931">East Asian Buildings</a>（CC BY 4.0）。单列提供转换坐标、筛选并关联编号的 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> 数据库，原始出处列于 sources 字段。下载 <a href="LH-overture.zip">临海镇及周边</a> 或 <a href="NX-overture.zip">南小吾村及周边</a>。两包不含融合估高。</li>
+<li>树冠采用 Meta 和 World Resources Institute（2026）的 <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">CHMv2</a>，按局部峰值聚合，CC BY 4.0。树种及株数未核。</li>
+<li>主底图与配色使用两期 Sentinel-2 真彩色，约 10 米，外围约 40 米。临海镇为 2026-10-14 和 11-30，南小吾村为 2026-09-23 和 11-22。地形来自平滑后的 Copernicus DEM GLO-30。<small>Contains modified Copernicus Sentinel data (2026). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</small></li>
+<li>地表层采用 Zanaga 等（2022）的 <a href="https://doi.org/10.5281/zenodo.7254221">ESA WorldCover 10 m 2021 v200</a>，<a href="https://esa-worldcover.org/en/data-access">CC BY 4.0</a>。图幅 N33E120 和 N36E114 按最近邻重投影至 10 米网格，以目标面内像元中心计数。分类占比与椭球面积采用不同口径。中心像元类别不能证明建筑存在或已拆除。<small>© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium</small></li>
+<li>网页渲染使用 <a href="多源重建/web/THREE-LICENSE.txt">Three.js · MIT</a>。本版未提供商业高清样图、原始色板或街景照片。</li></ul>
+</body></html>
