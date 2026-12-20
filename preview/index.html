@@ -1,18 +1,23 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>田野图册 · 镇村精修 · 临海镇与南小吾村</title><link rel="stylesheet" href="web/style.css?v=5"></head><body>
+<link rel="icon" href="data:,"><title>田野图册 · 镇村精修 · 临海镇与南小吾村</title><link rel="stylesheet" href="web/style.css?v=6"></head><body>
 <header>
 <div class="brand"><svg viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#154f42"/><path d="M5 18 21 9 37 18 21 27Z" fill="#c7ddab"/><path d="M6 23 21 31 36 23M8 29 21 36 34 29" stroke="#fff8da" stroke-width="2.1" fill="none"/><path d="M11 14 27 23M17 11 33 20" stroke="#154f42" stroke-width="2"/></svg><span>田野图册<small>镇村三维图册</small></span></div>
 <nav id="sites"><button data-k="LH" class="on"><em>01</em> 临海镇</button><button data-k="NX"><em>02</em> 南小吾村</button></nav>
-<div class="right"><button id="split" aria-pressed="false" title="在线打开 ArcGIS 高清地图，和三维模型并排查看">高清影像对照</button><a id="download" download>↓ <span>范围内建筑</span> GLB</a><button id="more">数据说明</button></div>
+<div class="right"><button id="split" aria-pressed="true" title="在高清影像和 Sentinel-2 卫星底图之间切换">切回卫星底图</button>
+<a id="download" download>↓ <span>建筑与院落</span> GLB</a><button id="more">数据说明</button></div>
 </header>
 <div id="work"><main id="stage">
+<div id="geoBase" inert></div>
+<div id="esriAttribution" hidden><a target="_blank" rel="noopener" href="https://www.arcgis.com/home/item.html?id=86265e5a4bbb4187a59719cf134e0018">Powered by Esri</a> · Esri, Vantor, Earthstar Geographics, GIS User Community · © OpenStreetMap contributors, TomTom, Garmin, METI/NASA, USGS</div>
 <div id="loading">正在读取地形与建筑…</div>
 <section id="info" class="card">
 <div id="region"></div><h1 id="place">临海镇</h1>
-<div id="summary"></div>
-<div id="scopeactions"><button id="areaview" title="定位并筛选参考范围">全镇</button><button id="onlyArea">只看范围内建筑</button></div>
-<details id="scopebox"><summary>村居与参考界</summary><select id="district" aria-label="定位村居"></select>
+<div id="summary"></div><div id="basestate" role="status">正在定位底图…</div><button id="onlyPhoto" aria-pressed="false">只看底图</button>
+<div id="scopeactions"><button id="areaview" title="定位并筛选参考范围">全镇</button><button id="onlyArea">只看建筑与院落</button></div>
+<details id="auditBox"><summary>逐栋复核与补建</summary>
+<p id="auditNote"></p><div><button id="nextUrgent" disabled>优先复核</button><button id="nextCandidate" disabled>补建候选</button></div>
+<a id="auditCSV" download>下载逐栋复核表 ↓</a></details><details id="scopebox"><summary>村居与参考界</summary><select id="district" aria-label="定位村居"></select>
 <label><input type="checkbox" id="refline" checked>目标参考界</label>
 <label><input type="checkbox" id="insideLine">村居分界</label>
 <label><input type="checkbox" id="otherline"><span id="othername"></span></label>
@@ -35,11 +40,7 @@
 <div id="switch"><div class="pair"><button id="aerial">逐栋对照</button><button id="season">更换时相</button></div><div id="views"></div></div>
 <div id="scale"></div>
 </main>
-<aside id="satellite" hidden aria-label="独立的在线高清影像窗口">
- <div class="mapHead"><strong id="realTitle">在线影像</strong><button id="refreshMap" title="根据左边的模型视点重新定位影像">跟随视点</button><a id="expandMap" target="_blank" rel="noopener noreferrer">单独打开 ↗</a><button id="closeMap" aria-label="关闭高清影像">×</button></div>
- <iframe id="realMap" referrerpolicy="no-referrer" title="ArcGIS 官方 Imagery Hybrid 影像地图" allowfullscreen></iframe>
- <div class="mapNote"><span id="coords"></span>ArcGIS · Esri 与影像提供方。两窗可独立缩放，拍摄时相和比例可能不同。加载受限时请单独打开。</div>
-</aside></div>
+</div>
 <footer><span id="source"></span><span>左键旋转　右键平移　滚轮缩放</span><span><a href="../sources.html" target="_blank">© OpenStreetMap contributors · Overture · Copernicus · 数据署名 ↗</a></span></footer>
 <dialog id="compare"><div class="modalhead"><strong>中心片区 · 逐栋对照</strong><button aria-label="关闭" class="close">×</button></div><div id="pairpane"><div><div id="imageframe"><div class="comparebox">
 <canvas id="overlay" width="800" height="800"></canvas></div></div>
@@ -51,6 +52,6 @@
 <div class="ctrl" id="adjust" hidden><p id="aligninfo"></p></div>
 <p id="metadata"></p><p>青色为建模轮廓，粉色为补充体块，橙色为待核轮廓，黄色为道路中心线，蓝色为水系。点击底图日期可切换时相。</p></dialog>
 <dialog id="doc"><div class="modalhead"><strong>数据与精度</strong><button class="close" aria-label="关闭">×</button></div><article id="sources"></article></dialog>
-<script src="web/backdrops.js"></script><script src="web/audit.js"></script><script src="web/areas.js"></script><script src="web/align.js?v=5"></script><script src="web/landcover.js"></script><script src="web/main.js?v=5"></script></body></html>
+<script src="web/backdrops.js"></script><script src="web/audit.js"></script><script src="web/areas.js"></script><script src="web/align.js?v=6"></script><script src="web/landcover.js"></script><script src="web/main.js?v=6"></script></body></html>
 
 

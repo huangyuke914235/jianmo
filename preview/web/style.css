@@ -43,3 +43,24 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 
 
 #roofCheck[aria-pressed=true]{background:#fde3ce;color:#93441c}.twin #summary{font-size:10px;letter-spacing:-.35px}.twin #summary strong{font-size:12px}.twin #satellite #coords{letter-spacing:0}#satellite a{display:inline-block}#satellite .mapNote{min-height:40px}
+
+#stage{isolation:isolate}#stage #geoBase{position:absolute;left:0;top:0;transform-origin:0 0;z-index:0;pointer-events:none;visibility:hidden;overflow:hidden;will-change:transform;background:#dedfda}
+#stage>canvas:not(#studyOutline){z-index:1}
+#stage #esriAttribution{position:absolute;left:auto;right:6px;bottom:3px;max-width:calc(100% - 150px);background:rgba(255,255,251,.95);color:#26382c;line-height:1.2;font:10px/1.25 Arial;padding:2px 7px;border-radius:4px;text-align:right;z-index:3}
+#esriAttribution a{font-weight:bold;color:#135a50}
+#basestate{font-size:11px;color:#577569;line-height:1.4;margin-bottom:6px}
+#onlyPhoto{display:block;width:100%;font-size:12px;color:#175542;font-weight:600;padding:6px;border-radius:5px;background:#e6eee7;margin:5px 0 7px}
+#onlyPhoto[aria-pressed=true]{background:#175643;color:white}#surfaceToggle:disabled{cursor:default;opacity:.46}
+#stage #switch{bottom:30px}#stage #scale{bottom:30px}
+#stage #studyOutline{z-index:1}
+@media(max-width:900px){#stage #switch{bottom:40px}#stage #esriAttribution{font-size:9px;max-width:100%;left:0;right:0;text-align:center;bottom:0}#views{max-width:96vw;overflow-x:auto}#basestate{font-size:10px}#onlyPhoto{font-size:11px;padding:4px}}
+
+#auditBox{border-top:1px solid #dce6de;padding:7px 0;font-size:12px}#auditBox summary{font-weight:600;color:#205645;cursor:pointer}#auditBox p{margin:6px 0;font-size:11px;line-height:1.55;color:#51675f}#auditBox>div{display:flex;gap:4px;margin:6px 0}#auditBox button{flex:auto;background:#e5ede7;color:#165346;padding:6px 2px;font-weight:600;font-size:11px;border-radius:5px}#auditBox button:hover,#another{background:#195546;color:white}#auditBox a{font-size:11px;color:#156a55;text-underline-offset:2px}#another{width:100%;padding:9px;border-radius:6px}.assessment{padding:4px 7px;margin:6px 0;background:#edf3ec;border-radius:7px}.assessment .row b{font-size:11px;text-align:right;max-width:78%}
+
+@media(max-width:650px){
+ #stage #info{max-height:calc(100% - 143px);width:178px}
+ #info:has(#layers[hidden]) #summary,#info:has(#layers[hidden]) #region,#info:has(#layers[hidden]) #scopebox{display:none}
+ #info:has(#layers[hidden]) #place{font-size:19px}
+ #stage #detail{top:auto;bottom:120px;right:8px;left:auto;max-height:42%;max-width:calc(100% - 16px);z-index:10}
+ header #split{font-size:10px;padding:6px 5px}#stage #switch{bottom:46px}
+}
