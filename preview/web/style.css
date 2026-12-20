@@ -20,3 +20,26 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 #lookupForm button{flex-shrink:0}#info:has(#layers[hidden]) #landBox{display:none}
 #stage #bgstatus{position:absolute;left:auto;right:18px;bottom:60px}#doc article p{line-height:1.8}#doc a,footer a{color:#316553}
 @media(max-width:680px){#stage #bgstatus{right:6px;bottom:97px;max-width:166px;font-size:10px}#info{max-height:calc(100% - 116px)}}
+
+#surfaceToggle{width:100%;padding:4px 0}#surfaceToggle span{margin-left:auto;font-size:11px;color:#718276}
+#split{color:#fff;background:#17644e;padding:8px 14px;box-shadow:0 1px 4px #26493421}
+#split:hover{background:#0e4a3a}#realLink{width:100%;background:#165744;padding:7px;margin-top:6px;color:#fff;border-radius:6px}
+#satellite{background:#f5f6ef;min-width:0;position:relative;flex-direction:column;border-left:2px solid #fff;overflow:hidden}
+#satellite:not([hidden]){display:flex}.twin #work{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:calc(100dvh - 86px)}
+.twin #stage{min-width:0;height:100%;min-height:0}
+#satellite .mapHead{padding:9px 14px;background:#fbfcf8;display:flex;align-items:center;gap:5px;color:#174b39}
+#satellite strong{margin-right:auto}#satellite button,#satellite a{padding:5px 8px;background:#e8f0e9;border-radius:6px;font-size:12px;font-weight:600;white-space:nowrap}
+#satellite #refreshMap{color:white;background:#1b634f}#satellite #closeMap{font-size:17px;line-height:18px;background:none}#realMap{flex:1;width:100%;min-height:0;border:0;background:#e4eadf}
+#satellite .mapNote{padding:8px 14px;border-top:1px solid #d8e2db;font-size:11px;background:#fcfcf9;color:#50675d;line-height:1.55}
+#coords{font-variant-numeric:tabular-nums;color:#174536;font-weight:600;margin-right:10px}
+.twin #info{top:10px;left:10px;width:191px;padding:10px 12px}.twin .tools{right:10px;top:10px}.twin #caption{display:none}
+.twin #summary{font-size:10px}.twin #scopeactions button{font-size:11px}.twin h1{font-size:18px}
+.twin #scale{bottom:9px;left:10px}.twin #switch{bottom:32px}.twin #views{max-width:46vw;overflow:auto}.twin #views button,.twin .pair button{padding:6px 10px;font-size:12px}
+.twin #detail{top:10px;right:57px;max-height:calc(100% - 132px)}.twin #stage #bgstatus{bottom:6px;right:10px}
+@media(max-width:980px){.twin #work{grid-template-columns:100%;grid-template-rows:53% 47%}.twin #satellite{border-left:none;border-top:2px solid #fff}.twin #views{max-width:96vw}.twin #switch{bottom:6px}.twin #info{max-height:calc(100% - 100px)}.twin #satellite .mapHead{padding:5px 8px}.twin #satellite .mapNote{padding:4px 9px;font-size:10px}.twin #detail{left:8px;right:auto}.twin #scale,.twin #stage #bgstatus{display:none}.twin #satellite strong{font-size:12px}.twin .tools .card button{height:32px}}
+@media(max-width:770px){header .brand span{display:none}.right{gap:4px}header .right>*{padding:6px}nav{left:36%}nav button{padding:7px 10px}header .right #split{font-size:11px;padding:7px}}
+@media(max-width:650px){.twin #work{height:calc(100dvh - 77px)}header nav{left:31%}header nav button{font-size:11px;padding:6px}header .brand svg{width:25px}header .right{gap:2px}header .right>*{font-size:10px;padding:5px 3px}.right #more{font-size:0}.right #more:before{content:"说明";font-size:10px}#satellite button,#satellite a{padding:5px;font-size:11px}.twin #info{max-height:calc(100% - 89px)}.twin #info:has(#layers[hidden]) #summary,.twin #info:has(#layers[hidden]) #region,.twin #info:has(#layers[hidden]) #scopebox,.twin #info:has(#layers[hidden]) .divider{display:none}.twin #info{width:167px}.twin #scopeactions button{padding:4px 3px}.twin #switch{gap:3px}.twin #detail{max-height:calc(100% - 86px)}.twin .tools{top:6px}.twin #north{display:none}#satellite .mapNote #coords{display:none}}
+@media(max-width:380px){header .brand{display:none}header nav{position:static;transform:none}.twin #satellite strong{font-size:11px}}
+
+
+#roofCheck[aria-pressed=true]{background:#fde3ce;color:#93441c}.twin #summary{font-size:10px;letter-spacing:-.35px}.twin #summary strong{font-size:12px}.twin #satellite #coords{letter-spacing:0}#satellite a{display:inline-block}#satellite .mapNote{min-height:40px}

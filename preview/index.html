@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:,"><title>田野图册 · 镇村精修 · 临海镇与南小吾村</title><link rel="stylesheet" href="web/style.css?v=4"></head><body>
+<link rel="icon" href="data:,"><title>田野图册 · 镇村精修 · 临海镇与南小吾村</title><link rel="stylesheet" href="web/style.css?v=5"></head><body>
 <header>
-<div class="brand"><svg viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#154f42"/><path d="M5 18 21 9 37 18 21 27Z" fill="#c7ddab"/><path d="M6 23 21 31 36 23M8 29 21 36 34 29" stroke="#fff8da" stroke-width="2.1" fill="none"/><path d="M11 14 27 23M17 11 33 20" stroke="#154f42" stroke-width="2"/></svg><span>田野图册<small>镇村精修 · 三维图册</small></span></div>
+<div class="brand"><svg viewBox="0 0 42 42"><rect width="42" height="42" rx="12" fill="#154f42"/><path d="M5 18 21 9 37 18 21 27Z" fill="#c7ddab"/><path d="M6 23 21 31 36 23M8 29 21 36 34 29" stroke="#fff8da" stroke-width="2.1" fill="none"/><path d="M11 14 27 23M17 11 33 20" stroke="#154f42" stroke-width="2"/></svg><span>田野图册<small>镇村三维图册</small></span></div>
 <nav id="sites"><button data-k="LH" class="on"><em>01</em> 临海镇</button><button data-k="NX"><em>02</em> 南小吾村</button></nav>
-<div class="right"><a id="download" download>↓ <span>范围内建筑</span> GLB</a><button id="more">数据说明</button></div>
+<div class="right"><button id="split" aria-pressed="false" title="在线打开 ArcGIS 高清地图，和三维模型并排查看">高清影像对照</button><a id="download" download>↓ <span>范围内建筑</span> GLB</a><button id="more">数据说明</button></div>
 </header>
-<main id="stage">
+<div id="work"><main id="stage">
 <div id="loading">正在读取地形与建筑…</div>
 <section id="info" class="card">
 <div id="region"></div><h1 id="place">临海镇</h1>
@@ -19,7 +19,7 @@
 <button id="contextView">对照参考范围</button><p>橙线为对照范围。部分区域超出模型覆盖。</p></details>
 <div class="divider"></div>
 <div class="jumprow"><button class="row ttl" id="collapse">图层<span id="arrow">⌃</span></button><button id="gotoCheck">建筑核查 ↓</button></div>
-<div id="landBox"><button id="land" class="row" aria-pressed="false" disabled>地表分类</button><div id="landLegend" hidden></div></div><div id="layers"></div>
+<div id="landBox"><button class="row" id="surfaceToggle" aria-pressed="true" title="点按切回原始卫星底图"><u class="dot" style="background:#688863"></u>地表细节<span>推演</span><i></i></button><button id="land" class="row" aria-pressed="false" disabled>地表分类</button><div id="landLegend" hidden></div></div><div id="layers"></div>
 <div id="checks">
 <div class="divider"></div>
 <button id="verify">查看高度差异</button>
@@ -35,17 +35,22 @@
 <div id="switch"><div class="pair"><button id="aerial">逐栋对照</button><button id="season">更换时相</button></div><div id="views"></div></div>
 <div id="scale"></div>
 </main>
+<aside id="satellite" hidden aria-label="独立的在线高清影像窗口">
+ <div class="mapHead"><strong id="realTitle">在线影像</strong><button id="refreshMap" title="根据左边的模型视点重新定位影像">跟随视点</button><a id="expandMap" target="_blank" rel="noopener noreferrer">单独打开 ↗</a><button id="closeMap" aria-label="关闭高清影像">×</button></div>
+ <iframe id="realMap" referrerpolicy="no-referrer" title="ArcGIS 官方 Imagery Hybrid 影像地图" allowfullscreen></iframe>
+ <div class="mapNote"><span id="coords"></span>ArcGIS · Esri 与影像提供方。两窗可独立缩放，拍摄时相和比例可能不同。加载受限时请单独打开。</div>
+</aside></div>
 <footer><span id="source"></span><span>左键旋转　右键平移　滚轮缩放</span><span><a href="../sources.html" target="_blank">© OpenStreetMap contributors · Overture · Copernicus · 数据署名 ↗</a></span></footer>
 <dialog id="compare"><div class="modalhead"><strong>中心片区 · 逐栋对照</strong><button aria-label="关闭" class="close">×</button></div><div id="pairpane"><div><div id="imageframe"><div class="comparebox">
 <canvas id="overlay" width="800" height="800"></canvas></div></div>
-<div class="ctrl" id="reviewtools"><label id="counter"><input type="number" id="jump" min="1" aria-label="跳至序号"><span id="total"></span></label><button id="prior">上一栋</button><button id="next">下一栋</button><button id="magnify">局部放大</button><button id="reviewHeight" title="依次查看原始估高分歧较大的记录">高度复核</button><button id="examples">切换时相</button><button id="numbers">显示序号</button></div></div>
+<div class="ctrl" id="reviewtools"><label id="counter"><input type="number" id="jump" min="1" aria-label="跳至序号"><span id="total"></span></label><button id="prior">上一栋</button><button id="next">下一栋</button><button id="magnify">局部放大</button><button id="reviewHeight" title="依次查看原始估高分歧较大的记录">高度复核</button><button id="examples">切换时相</button><button id="roofCheck" disabled>屋面参考</button><button id="numbers">显示序号</button></div></div>
 <div id="reviewpanel"><div id="item"></div><button id="toModel">在三维模型中定位</button>
 <p>点击轮廓或输入序号，用左右键逐栋切换。选择「高度复核」查看旧版标记有分歧的记录。</p>
-<p class="warning">星载影像约 10 米一个像元。局部放大便于检查轮廓关系，无法识别单栋屋瓦或测量高度。</p></div></div>
+<p class="warning">「屋面参考」橙色填充取自 2021 年 CBRA 约 2.5 米产品，可能有偏移或合并。真彩底图约 10 米一个像元。局部放大便于检查轮廓关系，无法识别单栋屋瓦或测量高度。</p></div></div>
 <div class="ctrl"><label>轮廓透明度 <input type="range" id="opacity" min="0" max="100" value="80"></label><button id="correction">配准信息</button><a id="original" target="_blank">查看原片 ↗</a></div>
 <div class="ctrl" id="adjust" hidden><p id="aligninfo"></p></div>
 <p id="metadata"></p><p>青色为建模轮廓，粉色为补充体块，橙色为待核轮廓，黄色为道路中心线，蓝色为水系。点击底图日期可切换时相。</p></dialog>
 <dialog id="doc"><div class="modalhead"><strong>数据与精度</strong><button class="close" aria-label="关闭">×</button></div><article id="sources"></article></dialog>
-<script src="web/backdrops.js"></script><script src="web/audit.js"></script><script src="web/areas.js"></script><script src="web/align.js?v=4"></script><script src="web/landcover.js"></script><script src="web/main.js?v=4"></script></body></html>
+<script src="web/backdrops.js"></script><script src="web/audit.js"></script><script src="web/areas.js"></script><script src="web/align.js?v=5"></script><script src="web/landcover.js"></script><script src="web/main.js?v=5"></script></body></html>
 
 

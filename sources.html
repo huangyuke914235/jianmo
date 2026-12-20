@@ -13,6 +13,12 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表和 GLB 只含目标范围内可见项。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2>课堂演示与高清影像</h2>
+<p>进入 <a href="preview/?site=LH&amp;compare=1">临海镇</a> 或 <a href="preview/?site=NX&amp;compare=1">南小吾村</a> 的影像对照。两侧可以分别缩放。转动或平移模型后，点「跟随视点」让影像重新定位至当前中心。也可单击建筑并选择「查看此处高清影像」。两边的方向、拍摄时间和比例尺可能不同，请使用路口、桥梁等地物判断对应关系。</p>
+<p>影像窗口为 ArcGIS 托管的 <a href="https://www.arcgis.com/home/item.html?id=86265e5a4bbb4187a59719cf134e0018">Esri Imagery Hybrid 公开地图</a>，由 Esri 及该视图标明的提供方供图。仅在用户进入对照时请求，地图中心与视野范围会发送给 ArcGIS。不同网络下服务可用性、日期、清晰度会变化。本站未提取或重发其中的瓦片，不将其数据写入模型。参考 <a href="https://goto.arcgis.com/termsofuse/viewsummary">Esri 使用说明</a>。</p>
+<p>近景地表结合可见建筑、道路与水系的距离、Meta/WRI 冠层高程、首期 Sentinel-2 的红光与近红外反射率比值推演。植被指数为（近红外 − 红光）/（近红外 + 红光），以每地第一期为固定参考。底图时相切换不会改动模型和植被指数。临海镇采用 S2B_51STT_20261014_0_L2A，南小吾村采用 S2B_50SLH_20260923_0_L2A。近景地表材质按中心 1.536 公里见方和外围分块加载，0.5 米与 2 米是计算网格间距。红光和近红外原始像元约为 10 米。关闭「地表细节」可查看卫星底图。</p>
+<p>「逐栋对照」内的「屋面参考」显示 2021 年 CBRA 约 2.5 米屋面分类。分类像元可能合并附房、院落，或因时相和偏移与建筑不一致。保留原始几何，不将这些像元直接转换为新房屋。</p>
+<p><a href="https://github.com/huangyuke914235/jianmo/tree/classroom-blender">下载 Blender 课堂工程</a>。用 Blender 4.5 LTS 打开后按 F12 渲染默认机位。课堂工程内嵌 Sentinel-2 底图和由树冠模型生成的地被遮罩。使用同一组几何，离线渲染的光照与地表材质有别于网页。</p>
 <h2>怎样核对一栋建筑</h2>
 <p>下载首页的逐栋核查表，在三维预览左侧输入模型编号。临海镇的 136486 和 136489 有局部交叠。可点「几何复核」查看这些记录及与道路或水系轴线交叉的轮廓。资料分歧暂时保留。选择「逐栋对照」后，点底图日期可对照两期影像，按左右键切换轮廓。</p>
 <p>高度以米为单位。优先使用建筑基准值或可用来源组合。原取三源中位数的记录中，如果最近两源相差不超过 1.5 米、离群间隔至少 5 米且总极差超过 6 米，则改用最近两源的均值。基准体块有效来源极差超过 4 米时标为待查。补充模型使用有效栅格估高或邻近估值。估高相近也不能证明绝对高度准确。</p>
@@ -27,5 +33,5 @@
 <li>树冠采用 Meta 和 World Resources Institute（2026）的 <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">CHMv2</a>，按局部峰值聚合，CC BY 4.0。树种及株数未核。</li>
 <li>主底图与配色使用两期 Sentinel-2 真彩色，约 10 米，外围约 40 米。临海镇为 2026-10-14 和 11-30，南小吾村为 2026-09-23 和 11-22。地形来自平滑后的 Copernicus DEM GLO-30。<small>Contains modified Copernicus Sentinel data (2026). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</small></li>
 <li>地表层采用 Zanaga 等（2022）的 <a href="https://doi.org/10.5281/zenodo.7254221">ESA WorldCover 10 m 2021 v200</a>，<a href="https://esa-worldcover.org/en/data-access">CC BY 4.0</a>。图幅 N33E120 和 N36E114 按最近邻重投影至 10 米网格，以目标面内像元中心计数。分类占比与椭球面积采用不同口径。中心像元类别不能证明建筑存在或已拆除。<small>© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium</small></li>
-<li>网页渲染使用 <a href="多源重建/web/THREE-LICENSE.txt">Three.js · MIT</a>。本版未提供商业高清样图、原始色板或街景照片。</li></ul>
+<li>网页渲染使用 <a href="多源重建/web/THREE-LICENSE.txt">Three.js · MIT</a>。站点和工程中未打包第三方商业高清影像、原始色板或街景照片。</li></ul>
 </body></html>
