@@ -11,32 +11,44 @@
 <tr><td>补充体块</td><td>163</td><td>285</td></tr>
 <tr><td>原可见体块</td><th>18,923</th><th>2,015</th></tr>
 <tr><td>双期屋顶调色</td><td>1,822</td><td>154</td></tr>
-<tr><td>优先复核</td><td>3,090</td><td>378</td></tr>
-<tr><td>新增候选体块</td><td>53</td><td>4</td></tr>
+<tr><td>综合优先复核</td><td>3,090</td><td>378</td></tr>
+<tr><td>估高可比来源 ≥ 2</td><td>10,444</td><td>1,448</td></tr>
+<tr><td>估高极差超过 4 米</td><td>7,108</td><td>830</td></tr>
+<tr><td>本轮修订估高</td><td>358</td><td>0</td></tr>
+<tr><td>延伸墙脚</td><td>42</td><td>0</td></tr>
+<tr><td>近景拟合树木</td><td>900</td><td>6,064</td></tr>
+<tr><td>补建候选合计</td><td>53</td><td>6</td></tr>
 <tr><td>推演院地</td><td>687</td><td>573</td></tr>
 <tr><td>推演门洞</td><td>288</td><td>187</td></tr>
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
 <h2>课堂演示与高清影像</h2>
-<p>打开 <a href="preview/?site=LH">临海镇</a> 或 <a href="preview/?site=NX">南小吾村</a>，等左侧提示「在线高清影像」后，旋转或缩放即可查看同一视角下的建筑和地面。点「只看底图」暂时隐藏模型。地图使用局部平面近似投影，地形起伏、视角、时相和轮廓偏差都会影响对齐。此处不能判断精确的房屋边线或影像地面分辨率。</p>
+<p>打开 <a href="preview/?site=LH">临海镇</a> 或 <a href="preview/?site=NX">南小吾村</a>，等左侧提示「在线高清影像」后，旋转或缩放即可查看同一视角下的建筑和地面。点「只看底图」暂时隐藏模型。点「核对轮廓」转为俯视，拖动「模型显示」可在同一视角下核对建筑。青色为已收录轮廓，金色为候选框。取相机目标周围的 25 个三角地形采样点拟合局部平面，再投影在线地图，地形起伏、视角、时相和轮廓偏差都会影响对齐。此处不能判断精确的房屋边线或影像地面分辨率。</p>
 <p>网页在场景下方嵌入 ArcGIS 托管的 <a href="https://www.arcgis.com/home/item.html?id=86265e5a4bbb4187a59719cf134e0018">Esri Imagery Hybrid 公开地图</a>，由 Esri 及该视图标明的提供方供图。默认联网请求底图，视点与显示范围会发送给 ArcGIS。也可直接进入 Sentinel-2 版本的 <a href="preview/?site=LH&amp;base=sentinel">临海镇</a> 或 <a href="preview/?site=NX&amp;base=sentinel">南小吾村</a>。不同网络下服务可用性、日期、清晰度会变化。本站未提取或重发其中的瓦片，不将其数据写入模型。参考 <a href="https://goto.arcgis.com/termsofuse/viewsummary">Esri 使用说明</a>。</p>
 <p>在 Sentinel-2 模式下，近景地表结合可见建筑、道路与水系的距离、Meta/WRI 冠层高程、首期 Sentinel-2 的红光与近红外反射率比值推演。植被指数为（近红外 − 红光）/（近红外 + 红光），以每地第一期为固定参考。底图时相切换不会改动模型和植被指数。临海镇采用 S2B_51STT_20261014_0_L2A，南小吾村采用 S2B_50SLH_20260923_0_L2A。近景地表材质按中心 1.536 公里见方和外围分块加载，0.5 米与 2 米是计算网格间距。红光和近红外原始像元约为 10 米。关闭「地表细节」可查看卫星底图。</p>
 <p>「逐栋对照」内的「屋面参考」显示 2021 年 CBRA 约 2.5 米屋面分类。分类像元可能合并附房、院落，或因时相和偏移与建筑不一致。基准模型保留原始几何。新增候选单独显示。</p>
-<p><a href="https://github.com/huangyuke914235/jianmo/tree/classroom-blender">下载 Blender 课堂工程</a>。用 Blender 4.5 LTS 打开后按 F12 渲染默认机位。课堂工程内嵌 Sentinel-2 底图和由树冠模型生成的地被遮罩。使用同一组几何，离线渲染的光照与地表材质有别于网页。</p>
+<p><a href="https://github.com/huangyuke914235/jianmo/tree/classroom-blender">下载 Blender 课堂工程</a>。用 Blender 4.5 LTS 打开后按 F12 渲染默认机位。课堂工程内嵌 Sentinel-2 底图和按树冠高度、地物距离和植被指数生成的地面材质。使用同一组几何，离线渲染的光照与地表材质有别于网页。</p>
+<h2>从两个编号开始</h2>
+<p>查看 <a href="preview/?site=LH&amp;building=131443">临海镇 131443</a>。原值 31.14 米，CNBH 11.78 米，补采 GBA 轮廓内 50 个像元的中位值为 12.15 米，距边缘至少 1.5 米的 33 个像元中位值为 12.41 米。按接近的两源调整到 11.97 米，仍保留高度待查标记。另 357 个修订体块的变化量在 0.12 至 0.75 米之间。编号 <a href="preview/?site=NX&amp;building=R-5">南小吾村 R-5</a> 为新增候选，屋面分类和另一套轮廓均支持此处存在地物，具体用途与高度待核。</p>
+<p>下载 <a href="preview/数据/LH_高程复核.csv" download>临海镇高程复核表</a> 或 <a href="preview/数据/NX_高程复核.csv" download>南小吾村高程复核表</a>。最低和最高值表示可用来源中的估高范围。综合优先复核还考虑轮廓、树冠和几何冲突等信息，与高度差异筛选的口径不同。</p>
 <h2>怎样核对一栋建筑</h2>
 <p>下载首页的逐栋复核表，在三维预览左侧输入模型编号。临海镇的 136486 和 136489 有局部交叠。可点「几何复核」查看这些记录及与道路或水系轴线交叉的轮廓。资料分歧暂时保留。选择「逐栋对照」后，点底图日期可对照两期影像，按左右键切换轮廓。</p>
-<p>原可见体块全部完成自动交叉比对。「逐栋复核与补建」可依次定位需要复核的项目。<a href="preview/数据/LH_逐栋复核.csv" download>临海镇复核表</a> · <a href="preview/数据/NX_逐栋复核.csv" download>南小吾村复核表</a>。原始属性另见 <a href="preview/数据/LH_公开核查.csv" download>临海镇</a> 和 <a href="preview/数据/NX_公开核查.csv" download>南小吾村</a>。</p>
-<p>选取屋面覆盖比例至少 85% 且两期色彩稳定的 Sentinel-2 像元，结合树冠检查，按一个像元 45%、多个像元 60% 的权重混入基准屋面色。可用的 1,976 栋中有 770 栋具备至少两个稳定像元。10 米像元仍可能混入周边地物。21 处高程剖面提示可能有屋脊，其中 20 处的来源估高相差超过 4 米，保留原屋型并标注疑点。</p>
-<p>补建候选采用 GBA 高程或 CBRA 屋面斑块，结合 CNBH 等证据，排除与现有建筑、道路及水面明显重叠的位置。R- 开头的编号表示近似框，可能是棚屋或院地，使用平顶示意。可在图层中分别开关「补建候选」和「院地与门墙」。院落推演集中在两地中心东西、南北各约 750 米的区域，根据可用空间及已有地物避让生成，不代表实际宅基地或院门位置。</p>
-<p>高度以米为单位。优先使用建筑基准值或可用来源组合。原取三源中位数的记录中，如果最近两源相差不超过 1.5 米、离群间隔至少 5 米且总极差超过 6 米，则改用最近两源的均值。基准体块有效来源极差超过 4 米时标为待查。补充模型使用有效栅格估高或邻近估值。估高相近也不能证明绝对高度准确。</p>
+<p>原可见体块全部完成自动交叉比对。「逐栋复核与补建」可依次定位需要复核的项目。<a href="preview/数据/LH_逐栋复核.csv?v=7" download>临海镇复核表</a> · <a href="preview/数据/NX_逐栋复核.csv?v=7" download>南小吾村复核表</a>。修订前的属性另见 <a href="preview/数据/LH_公开核查.csv" download>临海镇</a> 和 <a href="preview/数据/NX_公开核查.csv" download>南小吾村</a>。</p>
+<p>选取屋面覆盖比例至少 85% 且两期色彩稳定的 Sentinel-2 像元，结合树冠检查，按一个像元 45%、多个像元 60% 的权重混入基准屋面色。可用的 1,976 栋中有 770 栋具备至少两个稳定像元。10 米像元仍可能混入周边地物。补采后两地共有 59 处高程剖面中带偏高。只有临海镇 <a href="preview/?site=LH&amp;building=143885">143885</a> 与 <a href="preview/?site=LH&amp;building=110968">110968</a> 在长轴两半都出现中高信号、屋面覆盖不低于一半且估高差不超过 4 米。两栋原模型均为缓坡，现保留屋型。3 米估高格网无法精确刻画屋脊。</p>
+<p>补建候选采用 GBA 高程或 CBRA 屋面斑块，结合 CNBH 等证据，排除与现有建筑、道路及水面明显重叠的位置。R- 开头的编号为近似轮廓或推测框，可能是棚屋或院地，使用平顶示意。可在图层中分别开关「补建候选」和「院地与门墙」。院落推演集中在两地中心东西、南北各约 750 米的区域，根据可用空间及已有地物避让生成，不代表实际宅基地或院门位置。</p>
+<p>南小吾村 R-5 和 R-6 采用 <a href="https://source.coop/tge-labs/globalbuildingatlas-lod1">Taylor Geospatial 转换的 GBA.LoD1</a> 中标记为 ours2 的两个自提取轮廓，在本项目内裁切、转换坐标并重估高度。未将 OSM 或微软来源的轮廓用作这两处新增证据。临海另有 <a href="preview/数据/LH_待补证位置.json" download>9 处待补证位置</a>，估高分歧均超过 4 米，未加入模型。坐标为相对于当地模型原点的米制偏移。</p>
+<h2>高程与几何修订</h2>
+<p>临海补采 4 幅 GBA.Height 栅格，为 11,273 个体块补到原先缺少的像元，4,394 个体块达到至少 3 个样本且中位值不低于 1.8 米的比较门槛。按中心所属切片处理边缘重叠，避免重复取样。BFP、CNBH、GBA 等产品的年份、采样范围和算法不同，原始估高与本轮采用值一同保留。</p>
+<p>修订仅限中心细节区之外且无已知几何冲突的体块。屋面覆盖或独立轮廓需有支持，GBA 全部与内圈样本分别至少 6 个和 3 个，内外中位值相差小于 1 米。取相差不超过 1.5 米的两源均值。若有第三源，另要求与最近两源相隔至少 5 米，整体极差大于 6 米。采用 CNBH 时还要复核高覆盖像元。一致性筛查不能替代量测。</p>
+<p>建筑高度修订移动上部网格并保留屋脊抬升，另对 42 个存在地面间隙的体块向下延伸墙脚。补充体块点选时按实际网格基底定位。近景树木参考 CHMv2 高度峰和 16 个方向的剖面，避让房屋、门墙、路桥和水面。枝叶形状、树种、拟合株数均为示意。</p>
 <p>建筑 GLB 由 Blender 导出，以米为单位，包含主体、屋顶和独立的新建候选及院落网格。双坡顶、屋脊、色板、门窗、院墙及桥栏均为推演。对应的模型原点分别在 UTM 51N（244372.35，3764640.66）和 50N（331286.30，4201433.72）。垂直坐标以平滑后的中心地形为零。WebGL 逐步载入外围，底图或树冠可能稍晚出现。</p>
 <h2>空间范围</h2>
 <p>村居分组与简化参考线参考 <a href="https://github.com/thedavidweng/china-village-boundaries/releases/tag/v2026.06">china-village-boundaries v2026.06</a>。整理者以 CC0 提供整理工作，原始资料权属和精度未核准。临海镇按编码前缀 320924101 合并 20 个村居。另六个社区只作橙线对照。南小吾村采用 130183009010。东里庄镇其余区域只作背景，未建全镇。县界另参考 DataV，数据间可能有差异。正式范围应以主管部门发布为准。</p>
 <h2>数据来源与使用条件</h2>
 <ul>
 <li>基准来自 Che 等的 <a href="https://zenodo.org/records/15487037">3D-GloBFP</a>。<a href="https://zenodo.org/records/7923866">CNBH 10 m</a> 用于对照估高，<a href="https://zenodo.org/records/7861676">CBRA 2021</a> 用于屋面覆盖检查。上述数据经裁切、匹配或统计，原始资料见各记录，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。</li>
-<li>局部高度取自 Zhu, X. X., Chen, S., Zhang, F., Shi, Y. &amp; Wang, Y. (2025), <a href="https://doi.org/10.5194/essd-17-6647-2025">GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models</a>, Earth System Science Data, 17, 6647–6668。使用 GBA.Height 裁切、统计并与其他估值融合，覆盖不完整。遵守 <a href="https://tubvsig-so2sat-vm1.srv.mwn.de/terms_of_use.html">GBA 条款</a>及 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，含此估值的成果仅供非商业使用。</li>
+<li>局部高度取自 Zhu, X. X., Chen, S., Zhang, F., Shi, Y. &amp; Wang, Y. (2025), <a href="https://doi.org/10.5194/essd-17-6647-2025">GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models</a>, Earth System Science Data, 17, 6647–6668。使用 GBA.Height 裁切、统计并与其他估值融合，局部样本仍不足。遵守 <a href="https://tubvsig-so2sat-vm1.srv.mwn.de/terms_of_use.html">GBA 条款</a>及 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>，含此估值的成果仅供非商业使用。</li>
 <li>路网、河道、桥梁和补充轮廓来自 <a href="https://docs.overturemaps.org/attribution/">Overture Maps Foundation</a>。含 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> 数据及 <a href="https://zenodo.org/records/8174931">East Asian Buildings</a>（CC BY 4.0）。单列提供转换坐标、筛选并关联编号的 <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL 1.0</a> 数据库，原始出处列于 sources 字段。下载 <a href="LH-overture.zip">临海镇及周边</a> 或 <a href="NX-overture.zip">南小吾村及周边</a>。两包不含融合估高。</li>
 <li>树冠采用 Meta 和 World Resources Institute（2026）的 <a href="https://registry.opendata.aws/dataforgood-fb-forestsv2/">CHMv2</a>，按局部峰值聚合，CC BY 4.0。树种及株数未核。</li>
 <li>主底图与配色使用两期 Sentinel-2 真彩色，约 10 米，外围约 40 米。临海镇为 2026-10-14 和 11-30，南小吾村为 2026-09-23 和 11-22。地形来自平滑后的 Copernicus DEM GLO-30。<small>Contains modified Copernicus Sentinel data (2026). Produced using Copernicus WorldDEM-30 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018 provided under COPERNICUS by the European Union and ESA. All rights reserved.</small></li>
