@@ -17,3 +17,9 @@
 
 
 第六版的两份工程都重做了近景树木与地面材质，推演树体共 6,964 株。临海镇基于新补的 GBA.Height 栅格和原有估高，将 358 个体块按最近两源更新，42 个体块局部延伸墙脚。模型修订.json 保存了改动前后高度与来源组合。三角面属性 estimated_m 为当前估高，prior_height_conf_score 为上一版参考分。南小吾村 R-5、R-6 使用 Zhu 等的 GBA.Polygon 自提取轮廓，经 [Taylor Geospatial](https://source.coop/tge-labs/globalbuildingatlas-lod1) 转换、项目裁切及重建。仅供非商业研究，详见 [GBA 使用条件](https://tubvsig-so2sat-vm1.srv.mwn.de/terms_of_use.html)。
+
+## 第七版 · 逐墙检查与地类约束
+
+两地 20,938 栋共检查 106,050 段墙。Frontage 点颜色数据用于外围墙面的程序材质，按净空选择开口和遮挡，坡屋面细部随法线定向。近景地表以分类数据细分植被与铺装，保留原路网、树冠与建筑的约束。立面、门位、屋型、瓦纹及院界均含推演，没有取得可逐栋配准的新实拍。
+
+新增参考包括 [Qian Shi 等的东亚建筑轮廓](https://zenodo.org/records/8174931) 和 [Longxu Yan 的 PDLC 2021](https://zenodo.org/records/17231974)，原数据均采用 CC BY 4.0。本项目已裁切、投影转换、计算交叠及调整地面材质。轮廓可能同源，不能据此确证形状。
