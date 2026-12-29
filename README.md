@@ -22,3 +22,8 @@
 临海镇补采 4 幅 GBA.Height 后，按相近的两源估值修订 358 个体块，修正 42 处墙脚间隙。南小吾村保留原高度，补入两个 GBA.Polygon 自提取轮廓作为候选。近景树冠与地表同步更新。原建筑编号和历史估值可在高程对照表追溯。
 
 [临海估高示例](https://huangyuke914235.github.io/jianmo/preview/?site=LH&building=131443) · [南小吾村候选示例](https://huangyuke914235.github.io/jianmo/preview/?site=NX&building=R-5)
+
+
+## 第七版
+
+在建筑卡片展开「院地与立面核对」查看实际轮廓与 2021 年地类分类的叠合。可下载全部 20,938 行空间核对结果及对应的历史影像目录。新增 [Shi 等的东亚轮廓](https://zenodo.org/records/8174931) 和 [Yan 的 PDLC](https://zenodo.org/records/17231974) 均采用 CC BY 4.0。进行了空间匹配、分类采样、地面材质约束及程序门窗调整。无新增单栋实拍，影像目录不含原片。GLB 保留原几何，新增材质在网页和 Blender 工程中查看。详见[方法和限制](https://huangyuke914235.github.io/jianmo/sources.html#spatial)。

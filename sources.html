@@ -23,6 +23,26 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2 id="spatial">建筑轮廓与院地</h2>
+<p>点击建筑，展开「院地与立面核对」，或从<a href="preview/?site=LH&amp;building=132655">临海镇 132655</a> 和 <a href="preview/?site=NX&amp;building=1750848">南小吾村 1750848</a> 开始。两个例子中，推演院地都与以往分类中的道路或水体有交集。可能原因包括院界推断有误、分类错位和地物变化。</p>
+<section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead>
+<tbody><tr><td>受检建筑</td><td>18,923</td><td>2,015</td></tr>
+<tr><td>交并比 ≥ 0.8</td><td>18,907</td><td>2,007</td></tr>
+<tr><td>有地类样本</td><td>18,869</td><td>2,010</td></tr>
+<tr><td>墙段</td><td>94,723</td><td>11,327</td></tr>
+<tr><td>推演院地</td><td>687</td><td>573</td></tr>
+<tr><td>院地复查队列</td><td>69</td><td>48</td></tr>
+<tr><td>可绑定立面实拍</td><td>0</td><td>0</td></tr>
+<tr><td>逐栋核对表</td><td><a download href="preview/数据/LH_空间核对.csv">临海镇 ↓</a></td><td><a download href="preview/数据/NX_空间核对.csv">南小吾 ↓</a></td></tr>
+<tr><td>影像档案索引</td><td><a download href="preview/数据/LH_档案候选.csv">临海镇 ↓</a></td><td><a download href="preview/数据/NX_档案候选.csv">南小吾 ↓</a></td></tr></tbody></table></section>
+<ul>
+<li><a href="https://zenodo.org/records/8174931">Qian Shi 等，东亚建筑轮廓</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。裁切市级图层、转换投影，对每栋取交集面积除以并集面积的最大值。两套轮廓可能同源，高重合不能独立确认真实边界。筛得的三处疑似缺建中，有一处过窄、一处与树体重叠、一处穿过道路，均保留待核。</li>
+<li><a href="https://zenodo.org/records/17231974">Longxu Yan，PDLC 2021</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。约 2 米影像生成的地表分类。统计范围内原始有效像元中心，地类小图按标示间距进行最近邻抽样。建成类可能含场地，不能用来判断瓦色、屋脊、产权或建筑高度。院地样本为 −1 表示没有对应推演院地，0 表示没有有效像元。在排除样本少、轮廓或建成类差异较大的项目后，路水合计超过 2 个且超过 25% 的院地列入复查。</li>
+<li>地表分类用于细分推演铺装与植被，部分道路与模型不重合。检查每段墙面前方三条射线，受阻统计针对符合开窗尺寸且至少两条射线在约 2 米内遇建筑或模型水面的常规墙面。入口方向按净空与路网、地类、推演院地估计。近景保留已有几何门窗，外围用材质表现，坡顶瓦纹按屋面朝向生成。GLB 保留几何，完整材质请看网页或 Blender。</li></ul>
+<h2>实景线索能支持什么</h2>
+<p>南小吾村有两组 2021 年 4 月 14 日的 WorldView‑3 档案覆盖全村，见 NASA CMR <a href="https://cmr.earthdata.nasa.gov/search/concepts/G2793612564-CSDA.umm_json">第一条带</a>与<a href="https://cmr.earthdata.nasa.gov/search/concepts/G2793613206-CSDA.umm_json">第二条带</a>。临海镇 7 组跨年档案中，16,808 栋至少有一组全色和多光谱的共同范围完整覆盖。档案仅提供采集信息，未获取这些原片。射阳县公开的两片 0.2 米航测区域均在临海研究区外。</p>
+<p>在 KartaView、Panoramax 等公开渠道未找到可逐栋配准的新增街景。<a href="https://zfhcxjsj.yancheng.gov.cn/art/2026/6/24/art_2319_4433804.html">盐城住建局的金海村三组图集</a>与<a href="https://jsnews.jschina.com.cn/yc/a/202111/t20211115_2892733.shtml">临海镇融媒体中心供图</a>可用于了解片区风貌。尚不能把照片可靠地匹配到某一栋。<a href="https://www.jzs.gov.cn/atm/7/20230813111028386.pdf#page=37">东里庄镇绩效表</a>记录南小吾村两条道路工程，未提供足以重建的路宽和线位。</p>
+
 <h2>课堂演示与高清影像</h2>
 <p>打开 <a href="preview/?site=LH">临海镇</a> 或 <a href="preview/?site=NX">南小吾村</a>，等左侧提示「在线高清影像」后，旋转或缩放即可查看同一视角下的建筑和地面。点「只看底图」暂时隐藏模型。点「核对轮廓」转为俯视，拖动「模型显示」可在同一视角下核对建筑。青色为已收录轮廓，金色为候选框。取相机目标周围的 25 个三角地形采样点拟合局部平面，再投影在线地图，地形起伏、视角、时相和轮廓偏差都会影响对齐。此处不能判断精确的房屋边线或影像地面分辨率。</p>
 <p>网页在场景下方嵌入 ArcGIS 托管的 <a href="https://www.arcgis.com/home/item.html?id=86265e5a4bbb4187a59719cf134e0018">Esri Imagery Hybrid 公开地图</a>，由 Esri 及该视图标明的提供方供图。默认联网请求底图，视点与显示范围会发送给 ArcGIS。也可直接进入 Sentinel-2 版本的 <a href="preview/?site=LH&amp;base=sentinel">临海镇</a> 或 <a href="preview/?site=NX&amp;base=sentinel">南小吾村</a>。不同网络下服务可用性、日期、清晰度会变化。本站未提取或重发其中的瓦片，不将其数据写入模型。参考 <a href="https://goto.arcgis.com/termsofuse/viewsummary">Esri 使用说明</a>。</p>
