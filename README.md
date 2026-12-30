@@ -29,3 +29,9 @@
 用 Zhuohong Li 等的 [SinoLC‑1 华东](https://zenodo.org/records/7709370) 和 [华北](https://zenodo.org/records/7709035) 地类数据（CC BY 4.0）与前版 PDLC 交叉检查。两套资料都使用过部分同类影像，地类不能确定宅基地边界。临海镇 127198、135504 的推演地坪前缘分别内收 1.42 米、0.98 米。南小吾村 O-1056、O-672 两处院地降低了硬化地面的色彩比重。查看文本「院地复查记录.json」可按模型编号查原值与当前值。所有变化均为研究假设，未移动主体建筑。
 
 「08 · 近景门窗与檐沟（推演）」集合使用几何节点沿原有开口和檐边布置窗框、门扇与檐沟。两地共关联 794 个建筑编号，均无实拍立面绑定。可关闭该集合查看原有体块。独立 GLB 导出主体与院落，几何节点构件仅在网页和 Blender 内展示。网页还提供历史影像目录和逐栋核对结果，详情见[第八版说明](https://huangyuke914235.github.io/jianmo/sources.html#eighth)。
+
+## 第九版 · 屋面时序复查
+
+新增 2026 年六期 [Copernicus Sentinel-2 L2A](https://registry.opendata.aws/sentinel-2-l2a-cogs/) 真彩色，按楼栋筛选后对临海镇 983 栋、南小吾村 117 栋做了有限调色。「09 · 屋面构件（推演）」可独立隐藏。两地合计 1,046 个体块增加屋脊盖板、压边等推演构件。临海镇 8 个屋面附疑似光伏阵列，组件位置和尺寸仅为示意。可在文本编辑器中打开「屋面调色与推演记录.json」复查各栋用色与屋面命中数。
+
+参考 [Liu 等的 CBRA 2016–2021](https://zenodo.org/records/7861676) 与 [Bin Zhang 的 ChinaPV-10m-2024](https://zenodo.org/records/20179001)，均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，已作裁切与交叠统计。10 米色彩样本有混合地物影响。未取得可对应各栋的实拍立面与亚米级影像原片。详见[数据说明及逐栋记录](https://huangyuke914235.github.io/jianmo/sources.html#ninth)。
