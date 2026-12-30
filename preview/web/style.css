@@ -66,17 +66,17 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 }
 
 #checkSurface{margin:6px 0 9px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6px}
-#checkSurface button,#auditBox :is(#heightWalk,#spaceWalk){font-size:12px;padding:6px 2px;margin:0;background:#e6eee7;border-radius:6px;font-weight:600;color:#175542}
-#checkSurface button:hover,#checkSurface button[aria-pressed=true],#auditBox :is(#heightWalk,#spaceWalk):hover{background:#185846;color:#fff}
-#checkSurface button:disabled,#auditBox :is(#heightWalk,#spaceWalk):disabled{opacity:.65;cursor:default}
+#checkSurface button,#auditBox :is(#heightWalk,#spaceWalk,#changes8){font-size:12px;padding:6px 2px;margin:0;background:#e6eee7;border-radius:6px;font-weight:600;color:#175542}
+#checkSurface button:hover,#checkSurface button[aria-pressed=true],#auditBox :is(#heightWalk,#spaceWalk,#changes8):hover{background:#185846;color:#fff}
+#checkSurface button:disabled,#auditBox :is(#heightWalk,#spaceWalk,#changes8):disabled{opacity:.65;cursor:default}
 #checkSurface label{font-size:11px;white-space:nowrap;color:#386256}
 #modelAlpha{accent-color:#186454;width:100%;height:15px;margin:0;cursor:pointer}
 #overlayNote{grid-column:1/-1;font-size:11px;color:#5d6c65;margin:0;line-height:1.5}
-:is(#heightWalk,#spaceWalk){width:100%}#auditBox .auditLinks{display:flex;justify-content:space-around;margin:8px auto 0}
+:is(#heightWalk,#spaceWalk,#changes8){width:100%}#auditBox .auditLinks{display:flex;justify-content:space-around;margin:8px auto 0}
 #detail .surveyHeight{margin:7px 0;color:#775532;border-left:2px solid #c19760;padding:2px 7px;background:#f7f1e6}
 #detail .surveyHeight p,#detail .assessment p{font-size:11px;margin:3px 0;line-height:1.45}
 #detail .surveyHeight .row b{font-size:11px}
-@media(max-width:650px){#checkSurface button{font-size:11px}#checkSurface{gap:4px}#checkSurface label{font-size:10px}#auditBox :is(#heightWalk,#spaceWalk){font-size:11px}}
+@media(max-width:650px){#checkSurface button{font-size:11px}#checkSurface{gap:4px}#checkSurface label{font-size:10px}#auditBox :is(#heightWalk,#spaceWalk,#changes8){font-size:11px}}
 
 #auditBox #spaceWalk{margin:5px 0 0}.spaceReview{margin:7px 0;padding:8px 9px;border-radius:9px;background:#eef3ea;border:1px solid #cddfd4;color:#194c3b;font-size:12px}
 .spaceReview summary{cursor:pointer;font-weight:700;line-height:1.8}
@@ -100,3 +100,11 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 
 
 .spaceReview summary em{display:inline}
+
+#stage #auditBox #changes8{margin-top:5px;background:#165e4b;color:white}
+.spaceReview .choose8{display:flex;gap:2px;margin-top:5px;background:#dce5da;border-radius:7px;padding:3px}
+#detail .choose8 button,#item .choose8 button{font:600 11px system-ui;color:#42594a;background:none;line-height:1.4;flex:1;white-space:nowrap;padding:5px 0;margin:0;border:none;border-radius:5px}
+#detail .choose8 button[aria-pressed=true],#item .choose8 button[aria-pressed=true]{background:white;box-shadow:0 1px 3px #142d2422;color:#105440}
+.map8{display:flow-root}.map8[aria-busy=true]{opacity:.67}.spaceReview .flag8{background:#fffbee;padding:6px 8px;color:#7d471c;border-left:2px solid #b7602a}
+.orbit8{margin:8px 0 2px;padding:7px 0 2px;border-top:1px solid #cfdbcf;font-weight:650}
+.spaceReview a{font-size:11px;overflow-wrap:anywhere}.spaceReview .row b{max-width:64%}

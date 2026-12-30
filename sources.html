@@ -23,7 +23,25 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
-<h2 id="spatial">建筑轮廓与院地</h2>
+<h2 id="eighth">第八版 · 从地类到院地</h2>
+<p>在<a href="preview/?site=LH&amp;building=127198">临海镇 127198</a>或<a href="preview/?site=NX&amp;building=O-672">南小吾村 O-672</a>展开「院地与立面核对」。两张小图共用中心和比例尺，显示的颜色表示地类。棕色虚线是原推演院地，橙色实线只在有退让时显示。</p>
+<section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>
+<tr><td>有 SinoLC 样本</td><td>18,922</td><td>2,015</td></tr>
+<tr><td>三套产品可比</td><td>16,557</td><td>1,709</td></tr>
+<tr><td>三套占比均 ≥ 70%</td><td>1,740</td><td>889</td></tr>
+<tr><td>三套占比均 &lt; 35%</td><td>1,428</td><td>10</td></tr>
+<tr><td>有新增近景构件</td><td>271 栋</td><td>523 栋</td></tr>
+<tr><td>全色采样 ≤ 0.5 米的档案覆盖</td><td>15,296 栋</td><td>2,015 栋</td></tr>
+<tr><td>逐栋数据与 NASA 原始目录链接</td><td><a download href="preview/数据/LH_多源复核.csv">临海镇 ↓</a></td><td><a download href="preview/数据/NX_多源复核.csv">南小吾村 ↓</a></td></tr>
+</tbody></table><small>三套产品可比要求 SinoLC‑1 有效样本至少 12 个、PDLC 至少 5 个、CBRA 至少 4 个。前两者统计建成类，后者统计屋面类。建成类可包含工地或硬化场地。这些比例仅用来筛查差异，不能用于推定单栋还原精度。</small></section>
+<ul><li>Li 等的 <a href="https://zenodo.org/records/7709370">SinoLC‑1 华东</a>和<a href="https://zenodo.org/records/7709035">华北</a>（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）经研究范围裁切、投影转换和分类统计。卡片按原图最近邻显示，另从建筑外轮廓向内约 1.15 米和向外 1.65 米成对取样，排除落到相邻体块内的外点。分类图与 PDLC 可能使用相同的影像来源。时相及局部错位会影响判断，未对建筑统一平移。</li>
+<li>按两套资料的道路与水体分类重新检查 1,260 块推演院地。仅在原位置的重叠比例均下降，且东西和南北各平移 −2 至 2 米（1 米步长）的 25 组检验中两套资料的重叠比例均未增加，才采用前缘退让。临海镇 127198 和 135504 分别内收 1.42 米和 0.98 米。135504 仍有较高的路水重叠，保留待查。南小吾村 O-672、O-1056 仅依据共同的植被信号降低铺装色比重。原地类统计与新旧范围分别保留。院界和入口仅作演示。</li>
+<li>南小吾村附加 Li 等的 <a href="https://zenodo.org/records/17844789">SinoBF‑1</a> 遥感用途预测（<a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>）。仅展示双向最佳匹配、交并比至少 0.9 且质心距小于 1 米的 1,982 条推测。轮廓可能与前版同源，未依据这些类别改造民宅或认定学校。</li>
+<li>网页在中心片区外围近距离查看时，将原有冠层高度网格转换为离散树冠，避让模型建筑、道路及推演院地。树种、株数和位置均为估计。近景使用原模型已有的开口和檐边放置实体窗框、门扇和檐沟。<a href="https://www.ycnews.cn/xyxw/sheyang/2026/06-02/RkxjWjMr.html">八大家小学东校区现场报道</a>和<a href="https://www.ourjiangsu.com/a/20220103/164118109783.shtml">三乡河吴家桥照片</a>只提供片区线索。两地都没有可确切绑定到单栋的新立面实拍。GLB 保留建筑和更新的院地几何，网页与 Blender 另有近景构件。</li></ul>
+<h2>全色档案和原片的区别</h2>
+<p>查询 NASA CMR 中与<a href="https://cmr.earthdata.nasa.gov/search/granules.umm_json?provider=CSDA&amp;bounding_box=120.047,33.914,120.472,34.155&amp;page_size=500">临海镇</a>和<a href="https://cmr.earthdata.nasa.gov/search/granules.umm_json?provider=CSDA&amp;bounding_box=115.052,37.922,115.119,37.965&amp;page_size=500">南小吾村</a>有交集的历史全色数据。20,938 栋均至少被 1 条已知采样距离小于 1 米的档案完整包含。多光谱配对另外统计。公开缩略图无法判断门窗、颜色和屋脊，本次只使用档案元数据。详见 <a href="https://science.nasa.gov/earth-science/csda/vendor-vantor/">NASA 影像申请与访问说明</a>。</p>
+
+<h2 id="spatial">前版轮廓与院地筛查</h2>
 <p>点击建筑，展开「院地与立面核对」，或从<a href="preview/?site=LH&amp;building=132655">临海镇 132655</a> 和 <a href="preview/?site=NX&amp;building=1750848">南小吾村 1750848</a> 开始。两个例子中，推演院地都与以往分类中的道路或水体有交集。可能原因包括院界推断有误、分类错位和地物变化。</p>
 <section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead>
 <tbody><tr><td>受检建筑</td><td>18,923</td><td>2,015</td></tr>

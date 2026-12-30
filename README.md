@@ -27,3 +27,8 @@
 ## 第七版
 
 在建筑卡片展开「院地与立面核对」查看实际轮廓与 2021 年地类分类的叠合。可下载全部 20,938 行空间核对结果及对应的历史影像目录。新增 [Shi 等的东亚轮廓](https://zenodo.org/records/8174931) 和 [Yan 的 PDLC](https://zenodo.org/records/17231974) 均采用 CC BY 4.0。进行了空间匹配、分类采样、地面材质约束及程序门窗调整。无新增单栋实拍，影像目录不含原片。GLB 保留原几何，新增材质在网页和 Blender 工程中查看。详见[方法和限制](https://huangyuke914235.github.io/jianmo/sources.html#spatial)。
+
+
+## 第八版
+
+网页支持按编号切换 SinoLC‑1 与 PDLC 地类，核对原院地、修订院地和历史全色档案。实际核对的是地类与遥感产品，尚无可逐栋绑定的街景。近景门窗和檐沟依据模型开口推演。来源包括 Zhuohong Li 等的 [SinoLC-1 华东](https://zenodo.org/records/7709370) 及 [华北](https://zenodo.org/records/7709035)（CC BY 4.0）、[SinoBF-1](https://zenodo.org/records/17844789)（CC BY-NC 4.0），用于裁切、分类统计与估计用途匹配。仅供非商业研究。见[数据说明](https://huangyuke914235.github.io/jianmo/sources.html#eighth)。
