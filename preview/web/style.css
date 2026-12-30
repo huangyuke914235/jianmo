@@ -108,3 +108,27 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 .map8{display:flow-root}.map8[aria-busy=true]{opacity:.67}.spaceReview .flag8{background:#fffbee;padding:6px 8px;color:#7d471c;border-left:2px solid #b7602a}
 .orbit8{margin:8px 0 2px;padding:7px 0 2px;border-top:1px solid #cfdbcf;font-weight:650}
 .spaceReview a{font-size:11px;overflow-wrap:anywhere}.spaceReview .row b{max-width:64%}
+
+.series9{margin:10px 0 12px;background:#f1f5ef;border:1px solid #dce6db;border-radius:10px;padding:10px 11px;font-size:12px;line-height:1.55;color:#344c44}
+.series9 .title9,.series9 .paint9{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.series9 .title9{justify-content:space-between;line-height:1.4}
+.series9 .title9 b{font-size:14px;color:#173d32}
+#detail .series9 small{font-size:11px;letter-spacing:0;color:#506c5e}
+#detail .series9 p{font-size:12px;line-height:1.55;margin:7px 0;color:#52665c}
+#detail .series9 .warn9{color:#89532c;margin-bottom:0}
+.series9 summary{cursor:pointer;font-weight:600;margin:8px 0 3px;color:#254a3d;list-style:revert;font-size:12px}
+.series9 .paint9{margin-top:7px;font-size:11px}
+.series9 .paint9 i{border:1px solid #344c4424;width:18px;height:18px;border-radius:5px}
+#detail #swap9{color:#fff;background:#215949;border:0;border-radius:6px;padding:6px 8px;line-height:1.3;font-size:12px;margin:0 0 0 auto;cursor:pointer;min-height:28px;width:auto}
+.bars9{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin:8px 0;font-variant-numeric:tabular-nums}
+.bars9 div{text-align:center;font-size:10px;color:#52665c}
+.bars9 i{display:block;height:31px;background:linear-gradient(to top,#4a856d var(--load),#dce6db var(--load));border-radius:3px;margin:2px 0}
+.series9 a{color:#286a56;font-size:12px}
+#auditBox #reset9[aria-pressed=true]{background:#8c6536;color:#fff}
+#detail .series9 details{padding:0;margin:0;border:0;background:transparent}
+@media(max-width:650px){.series9{margin-top:4px;padding:7px 9px}.bars9 i{height:22px}}
+.series9 i::after{display:none;content:none}
+.series9 i{padding:0}
+.series9 .bars9 i{width:100%}
+.series9 .colors9 i{height:17px;border:1px solid #305d4026}
+.series9 .colors9 .na9{background:repeating-linear-gradient(-45deg,#e5ebe2,#e5ebe2 2px,transparent 2px,transparent 5px)}

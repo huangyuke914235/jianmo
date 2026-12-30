@@ -23,6 +23,30 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2 id="ninth">第九版 · 屋面颜色、轮廓与院地</h2>
+<p>选择一栋楼，点「查看改动前」可在同一角度比较改动。屋面时序显示各年的屋面分类与当前轮廓重叠情况。若当年一个样本也没有，显示横线。每一栋的拍摄期、有效像元和处理决定均可在表格里复查。</p>
+<section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>
+<tr><td>主体体块 / 另列候选</td><td>18,923 / 53</td><td>2,015 / 6</td></tr>
+<tr><td>主体内有屋面分类样本</td><td>18,871</td><td>2,006</td></tr>
+<tr><td>内外点对可用的主体</td><td>17,515</td><td>1,819</td></tr>
+<tr><td>有效轮廓点对</td><td>439,743</td><td>39,894</td></tr>
+<tr><td>优先核查的轮廓</td><td>278</td><td>27</td></tr>
+<tr><td>推演院地 / 优先核查</td><td>687 / 234</td><td>573 / 271</td></tr>
+<tr><td>跨期调色</td><td>983</td><td>117</td></tr>
+<tr><td>增加屋面构件的体块</td><td>931</td><td>115</td></tr>
+<tr><td>单栋实例</td><td><a href="preview/?site=LH&amp;building=137164">疑似光伏 ↗</a></td><td><a href="preview/?site=NX&amp;building=1751265">屋脊与色差 ↗</a></td></tr>
+<tr><td>逐栋时序表</td><td><a href="preview/数据/LH_屋面时序.csv" download>临海镇 ↓</a></td><td><a href="preview/数据/NX_屋面时序.csv" download>南小吾村 ↓</a></td></tr>
+</tbody></table></section>
+<h3>如何复核</h3>
+<ul><li>屋面时序取自 Liu、Tang、Feng、Lyu 的 <a href="https://zenodo.org/records/7861676">CBRA 2016–2021 v2</a>。对落在当前轮廓内的像元中心，逐年统计屋面分类命中数。这是由 Sentinel-2 推导的 2.5 米分类结果，有漏检和混合像元，不能当作同期原始照片或独立测量。61 个主体没有可用的内部样本。</li>
+<li>沿至少 3.5 米的边，以约 2.5 米间距向内外各取 2.6 米。剔除落到其他已知主体内的外点。若至少 8 对有效、其中至少 3 对且占比不低于 25% 反复出现内无外有，则列为优先核查。反复指六年中至少四年。院地内至少 5 个样本、四年或以上有半数被识别为屋面时也标记。两项可能重叠，不能直接推断房屋移位或院墙错误。本次没有依此移动墙线。</li>
+<li>包含经处理的 2026 年 Copernicus Sentinel 数据。使用 <a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/">Sentinel-2 L2A</a> 的 10 米真彩色和 20 米场景分类，后者以最近邻对齐。临海镇使用 2 月 21 日、4 月 2 日、5 月 12 日、7 月 31 日、10 月 7 日和 12 月 1 日，后两景边缘有空缺。南小吾村使用 2 月 20 日、4 月 6 日、5 月 11 日、6 月 22 日、10 月 8 日和 12 月 2 日。表头含各景编号。</li>
+<li>要求单栋覆盖像元至少 85%，仅一个像元时要求至少 95%。保留场景分类 5 且三通道均在 13–249 的像元，至少三期可用。取各期中值再跨期取中值。若任何一期的通道占比偏离中位超过 0.06，或平均亮度极差超过 92，保留原色。另筛掉高树冠占比超过 10%、SinoLC 建成类低于 55%、建成依据过弱或偏绿的记录。对余下屋面做亮度补偿并与上版工程原色混合，每通道变化最多 34 级。最大变化不足 4 级时不改。这些是展示用的保守规则，不能认定瓦片材质、漆色或翻修时间。</li>
+<li>屋面压边和脊盖的位置来自已有三维网格。临海镇有 104 个主体与 <a href="https://zenodo.org/records/20179001">Bin Zhang 的 ChinaPV-10m-2024</a> 斑块重叠至少一半。仅在调色通过、重叠至少 72%、至少 10 个高覆盖像元、至少四期可用、低亮度且色差较小的平屋面内，取不透水地表上的光伏斑块与屋面交集做阵列示意。8 栋符合。数量、间距、朝向与支撑高度均为推演。CBRA 和 ChinaPV 已做区域提取与统计，按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名。未将全球集中式电站数据用作分布式光伏确证。</li></ul>
+<h3>原片与实拍的缺口</h3>
+<p>逐区比对了 <a href="https://zenodo.org/records/6810792">WorldStrat</a> 的 3,928 个不同样区和 <a href="https://registry.opendata.aws/satellogic-earthview/">Satellogic EarthView</a> 公开目录中的 49N–52N 分区。没有发现落在研究范围的样区。历史商业影像记录只有档案覆盖信息，未取得可用的亚米级原片。网页高清底图在线显示，下载包不含该服务的切片。</p>
+<p>补查<a href="https://www.ycnews.cn/xyxw/sheyang/2024/06-25/q19gQZGD.html">临海镇社区建设报道</a>、<a href="https://www.ycnews.cn/minsheng/2026/09-21/xDLL2agD.html">八大家社区报道</a>、<a href="https://www.jzs.gov.cn/atm/7/20230813111028386.pdf#page=37">东里庄镇道路项目</a>及公开地名与地址线索。仍无法把立面实拍可靠对应至单栋，门窗、院墙与高度沿用此前估计。汇报时宜标明「多源遥感辅助的三维推演」。</p>
+
 <h2 id="eighth">第八版 · 从地类到院地</h2>
 <p>在<a href="preview/?site=LH&amp;building=127198">临海镇 127198</a>或<a href="preview/?site=NX&amp;building=O-672">南小吾村 O-672</a>展开「院地与立面核对」。两张小图共用中心和比例尺，显示的颜色表示地类。棕色虚线是原推演院地，橙色实线只在有退让时显示。</p>
 <section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>

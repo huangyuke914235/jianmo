@@ -32,3 +32,11 @@
 ## 第八版
 
 网页支持按编号切换 SinoLC‑1 与 PDLC 地类，核对原院地、修订院地和历史全色档案。实际核对的是地类与遥感产品，尚无可逐栋绑定的街景。近景门窗和檐沟依据模型开口推演。来源包括 Zhuohong Li 等的 [SinoLC-1 华东](https://zenodo.org/records/7709370) 及 [华北](https://zenodo.org/records/7709035)（CC BY 4.0）、[SinoBF-1](https://zenodo.org/records/17844789)（CC BY-NC 4.0），用于裁切、分类统计与估计用途匹配。仅供非商业研究。见[数据说明](https://huangyuke914235.github.io/jianmo/sources.html#eighth)。
+
+## 第九版 · 六年屋面分类与六期真彩色
+
+[临海镇屋面示例](https://huangyuke914235.github.io/jianmo/preview/?site=LH&building=137164) · [南小吾村屋面示例](https://huangyuke914235.github.io/jianmo/preview/?site=NX&building=1751265) · [筛选规则、来源与时序表](https://huangyuke914235.github.io/jianmo/sources.html#ninth)
+
+按编号复查 20,938 个主体与 59 个补建候选。1,100 个主体有限调色，1,046 个增加推演屋面构件。305 个轮廓和 505 处推演院地列为优先核查。两类疑点可能重复。新增屋面数据在网页加载时叠加，单独下载的 GLB 包含调色与推演屋面网格。第八版及更早的历史表格记录当时的基准值。
+
+本次使用经处理的 2026 年 Copernicus Sentinel-2 数据，以及 Liu 等的 [CBRA](https://zenodo.org/records/7861676) 和 Bin Zhang 的 [ChinaPV](https://zenodo.org/records/20179001)（均已裁切统计，CC BY 4.0）。未取得用于逐栋建模的亚米级原片和实拍立面。
