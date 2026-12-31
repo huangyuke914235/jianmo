@@ -48,3 +48,7 @@
 对临海镇 496 处、南小吾村 296 处编号逐一做了自动空间比对。优先核查 61 处多源重叠。758 处增加推演立面、院门或檐边。新增独立场地示意不计入原有建筑数。未取得亚米级原片或可定位至单栋的实拍立面。保留原主体轮廓与估高。
 
 限非商业研究展示。使用 Zhu 等 [GBA.LoD1](https://huggingface.co/datasets/zhu-xlab/GBA.LoD1)（[Taylor Geospatial 转换版](https://source.coop/tge-labs/globalbuildingatlas-lod1)，CC BY-NC 4.0），Chen 等 [GBHM](https://zenodo.org/records/13285155) 和 [WRI、Meta CHM](https://registry.opendata.aws/dataforgood-fb-forests/)（CC BY 4.0），已做局地裁切、配准对照和统计。详见来源页。
+
+## 第十一版
+
+[南小吾村逐院图册](https://huangyuke914235.github.io/jianmo/courts.html) 连到 61 处三维视角与外部影像目录。校正两地共 206 组院门。南小吾村工程增加 61 台按院落编号命名的相机和 3,903 个推演构件。未取得逐栋实景或原片。

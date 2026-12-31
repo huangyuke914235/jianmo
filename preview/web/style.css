@@ -152,3 +152,13 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 #detail .case10 #hidePlace10{padding:4px 7px}
 #detail .case10 .mode10 button{min-width:0}
 @media(max-width:650px){.case10{padding:7px 10px;margin:5px 0}#detail .case10 p{margin:3px 0}#detail .case10 .actions10{margin:6px 0}#detail #grid10{max-width:250px;margin:auto}}
+
+#detail .court11{background:#fff6e9;border-color:#eadabf;padding:10px 11px}
+#detail .court11 a,#detail .info11 a{display:block;color:#0c654c;font-size:12px;margin:5px 0}
+#detail .court11 .actions10{display:flex;gap:4px;margin:6px 0}
+#detail .court11 button{padding:6px 2px;flex:1;font-size:12px}
+#detail #evidence11{width:100%;padding:6px 2px;border:1px solid #dcc6ac;background:#fffdf6;border-radius:6px;cursor:pointer;color:#87481e}
+#detail #evidence11[aria-pressed=true]{background:#f6d4ac}
+#detail .court11 button#see11{background:#205a49;color:white}
+#detail .info11{font-size:12px;line-height:1.6;padding:9px 0;border-bottom:1px solid #dee5dc}
+#detail .info11 summary{cursor:pointer;color:#175e4c}
