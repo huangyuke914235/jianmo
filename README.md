@@ -40,3 +40,11 @@
 按编号复查 20,938 个主体与 59 个补建候选。1,100 个主体有限调色，1,046 个增加推演屋面构件。305 个轮廓和 505 处推演院地列为优先核查。两类疑点可能重复。新增屋面数据在网页加载时叠加，单独下载的 GLB 包含调色与推演屋面网格。第八版及更早的历史表格记录当时的基准值。
 
 本次使用经处理的 2026 年 Copernicus Sentinel-2 数据，以及 Liu 等的 [CBRA](https://zenodo.org/records/7861676) 和 Bin Zhang 的 [ChinaPV](https://zenodo.org/records/20179001)（均已裁切统计，CC BY 4.0）。未取得用于逐栋建模的亚米级原片和实拍立面。
+
+## 第十版 · 复查 792 处疑点
+
+[临海镇运动场示意](https://huangyuke914235.github.io/jianmo/preview/?site=LH&building=132558&focus=place) · [南小吾村补建候选](https://huangyuke914235.github.io/jianmo/preview/?site=NX&building=1751313&focus=place) · [方法、来源和两地疑点表](https://huangyuke914235.github.io/jianmo/sources.html#tenth)
+
+对临海镇 496 处、南小吾村 296 处编号逐一做了自动空间比对。优先核查 61 处多源重叠。758 处增加推演立面、院门或檐边。新增独立场地示意不计入原有建筑数。未取得亚米级原片或可定位至单栋的实拍立面。保留原主体轮廓与估高。
+
+限非商业研究展示。使用 Zhu 等 [GBA.LoD1](https://huggingface.co/datasets/zhu-xlab/GBA.LoD1)（[Taylor Geospatial 转换版](https://source.coop/tge-labs/globalbuildingatlas-lod1)，CC BY-NC 4.0），Chen 等 [GBHM](https://zenodo.org/records/13285155) 和 [WRI、Meta CHM](https://registry.opendata.aws/dataforgood-fb-forests/)（CC BY 4.0），已做局地裁切、配准对照和统计。详见来源页。

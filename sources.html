@@ -23,6 +23,31 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2 id="tenth">第十版 · 792 处疑点的复查结果</h2>
+<p>本次沿用第九版的名单。点选疑点建筑，展开「四层对照」切换屋面、高度、树冠和地类。选「观察立面」时相机会转向按现有净空推算的观察面，并切换到本地底图以便低角度观察。可从顶栏切回在线高清影像。模型门窗、檐线、院墙、门扇和朝向仍然含有推演。</p>
+<section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>
+<tr><td>复查编号</td><td>496</td><td>296</td></tr>
+<tr><td>院地多源重叠 · 优先核查</td><td>0</td><td>61</td></tr>
+<tr><td>轮廓反向</td><td>251</td><td>24</td></tr>
+<tr><td>院地重叠</td><td>217</td><td>206</td></tr>
+<tr><td>对图层偏移敏感</td><td>28</td><td>5</td></tr>
+<tr><td>有 GBHM 样本</td><td>324</td><td>243</td></tr>
+<tr><td>新增立面、院门或檐边构件</td><td>462 处</td><td>296 处</td></tr>
+<tr><td>细化院门</td><td>104 处</td><td>102 处</td></tr>
+<tr><td>场地对照</td><td><a href="preview/?site=LH&amp;building=132558&amp;focus=place">运动场 ↗</a></td><td><a href="preview/?site=NX&amp;building=1751313&amp;focus=place">补建候选 ↗</a></td></tr>
+<tr><td>复查记录</td><td><a href="preview/数据/LH_疑点复核.csv" download>临海镇 ↓</a></td><td><a href="preview/数据/NX_疑点复核.csv" download>南小吾村 ↓</a></td></tr>
+</tbody></table></section>
+<h3>复查方法</h3>
+<p>原名单包括 305 个轮廓疑点和 505 处推演院地，有 18 处重复。按第九版屋面命中规则复测。每个编号用最近的其他建筑作为参照，只选 420 米以内、至少有 8 对采样点的体块。最多选 60 个，少于 16 个不试算。将两组邻近体块分别求得的偏移量交叉检验。在 10 米搜索半径内，要求两组最优位移均不超过 9 米、相差不超过 2.25 米，且应用到另一组时内外命中率之差的增益均至少为 0.045。47 处满足，偏移仅用于分类图采样。30 个轮廓、5 处院地低于原阈值。没有因此移动楼栋或更改楼高。</p>
+<p>仍有院地告警，且 GBA 轮廓覆盖院地至少 40%、院内 GBA 高度样本至少 4 个且中值至少 2.5 米时，优先分到「院地多源重叠」。其余依次分到轮廓反向、院地重叠、偏移敏感。多种数据可能依赖相同的遥感来源。高值可来自相邻建筑、树木或时相差异，61 处均保留待查。图中网格按 64 × 64 格为屏幕重采样，底层分辨率不变。朝向由三条平行射线与前方 16 米内建筑、道路、地类及院地的关系推断。</p>
+<ul><li>Zhu 等的 <a href="https://huggingface.co/datasets/zhu-xlab/GBA.LoD1">GlobalBuildingAtlas LoD1</a> 经 <a href="https://source.coop/tge-labs/globalbuildingatlas-lod1">Taylor Geospatial 转换</a>，本项目再裁切和计算交叠，遵循 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>。临海镇 496 个最佳匹配全部标为 3dglobfp，与原体块同源。南小吾村 260 处与标记为 ours2 的轮廓相交，另 36 处无相交。相交不足以证明同一栋。</li>
+<li>Chen 等的 <a href="https://zenodo.org/records/13285155">GBHM 10 米高度图</a> 逐栋统计有效中心点，按原值除以 100 还原米。<a href="https://registry.opendata.aws/dataforgood-fb-forests/">Meta 与 WRI 的 CHM</a> 对比两版同位置高于或等于 3 米的树冠信号，零值可能是缺测。以上按 <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> 署名，已做裁切统计。另沿用此前 GBA.Height、SinoLC、PDLC 与 CBRA 数据。</li></ul>
+<h3>两处新增场景</h3>
+<p>临海镇运动场结合<a href="https://www.sheyang.gov.cn/art/2026/9/4/art_31093_4451629.html">镇区及五岸片区详细规划草案</a>及八期经处理的 Copernicus Sentinel-2 真彩色参考。以 12 个路口配准，平面拟合均方根误差约 2.51 米，留一预测最大误差 7.17 米。按约 34.5 米外半径和约 71.81 米弧心间距推演，未认定分道数或竣工状态。12 次留一配准与 132558 号楼的间隔均超过 10 米。</p>
+<p>南小吾村在疑点附近筛出 14 个 GBA 候选。仅 1751313 附近一处单独建成候选示意，约 29.2 平方米，按 GBA 高度网格中值 3.52 米占位。该位置两套地类均指向建成，历史分类有反复屋面信号，未压到现有主体、院地或路面。候选可能来自轮廓偏移，不能作为确证建筑。两处示意均可单独隐藏，GLB 内对应 place10_scope。</p>
+<h3>原始影像与街景</h3>
+<p>另查 <a href="https://github.com/fMoW/dataset">fMoW</a> 的 1,047,691 条 RGB 定位记录、<a href="https://huggingface.co/datasets/MykolaL/FBIS-73M">FBIS-73M</a> 的 1,478,096 个公开足迹，以及 <a href="https://huggingface.co/datasets/isp-uv-es/openearthmap-taco">OpenEarthMap TACO</a> 的上海样区。没有找到与两地范围匹配的可用亚米级原片。<a href="https://www.webmap.cn/tempStore.do?dataId=14137&amp;method=siteDetail&amp;sss=&amp;storeId=91">江苏省航摄目录</a>列有覆盖盐城全域、优于 0.2 米的航摄成果。<a href="https://amap.csgpc.org/detail/27094.html">河北省 2026 版地理信息资源说明</a>列有全省亚米级影像及地标全景。这些为目录线索。当前未取得原片，学校、企业和工程公告也不足以绑定实拍立面。</p>
+
 <h2 id="ninth">第九版 · 屋面颜色、轮廓与院地</h2>
 <p>选择一栋楼，点「查看改动前」可在同一角度比较改动。屋面时序显示各年的屋面分类与当前轮廓重叠情况。若当年一个样本也没有，显示横线。每一栋的拍摄期、有效像元和处理决定均可在表格里复查。</p>
 <section><table><thead><tr><th>检查项</th><th>临海镇</th><th>南小吾村</th></tr></thead><tbody>

@@ -132,3 +132,23 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 .series9 .bars9 i{width:100%}
 .series9 .colors9 i{height:17px;border:1px solid #305d4026}
 .series9 .colors9 .na9{background:repeating-linear-gradient(-45deg,#e5ebe2,#e5ebe2 2px,transparent 2px,transparent 5px)}
+
+.case10{padding:11px 11px 9px;border-radius:10px;background:#eef4f1;border:1px solid #d3e3da;margin:8px 0;color:#294d40;font-size:12px;line-height:1.56}
+#detail .case10 header{display:flex;align-items:center;justify-content:space-between;position:static;padding:0;box-shadow:none;background:none;border:none;width:auto;height:auto;gap:3px}
+#detail .case10 header b{font-size:14px;color:#204839}
+#detail .case10 header span{font-size:11px;color:#905631;background:#fbf1e3;border:1px solid #efdfcc;padding:1px 6px;border-radius:5px}
+#detail .case10 p{font-size:12px;line-height:1.55;margin:6px 0;color:#415e53}
+#detail .case10 .actions10,#detail .mode10{display:flex;gap:4px;flex-wrap:wrap;margin:7px 0}
+#detail .case10 button{border:1px solid #cbd9d2!important;font-weight:600;color:#2c584b;background:#fff;cursor:pointer;font-size:12px;line-height:1.35;padding:6px 7px;border-radius:6px;margin:0;width:auto;display:block;flex:auto}
+#detail .case10 .mode10 button{padding:4px;font-size:12px}
+#detail .case10 button:hover{background:#dfebe7}
+#detail .case10 #look10,#detail .case10 [aria-pressed=true]{background:#185542;color:white}
+#detail .case10 summary{list-style:revert;cursor:pointer;font-size:12px;font-weight:600;margin-top:5px}
+#detail .case10 details{border:none;padding:0;margin:4px 0;background:transparent}
+#detail #grid10{width:100%;height:auto;display:block;position:static;aspect-ratio:1;border-radius:6px;border:1px solid #d8e0d8;pointer-events:none}
+#detail .case10 .pair10{display:flex;gap:4px;justify-content:space-between;flex-wrap:wrap;border-bottom:1px solid #d7e2dc;padding:4px 0;font-variant-numeric:tabular-nums}
+#detail .case10 .pair10 strong{text-align:right;font-weight:600}
+#detail .case10 a{display:block;color:#255d49;margin-top:7px}
+#detail .case10 #hidePlace10{padding:4px 7px}
+#detail .case10 .mode10 button{min-width:0}
+@media(max-width:650px){.case10{padding:7px 10px;margin:5px 0}#detail .case10 p{margin:3px 0}#detail .case10 .actions10{margin:6px 0}#detail #grid10{max-width:250px;margin:auto}}
