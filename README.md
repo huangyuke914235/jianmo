@@ -35,3 +35,9 @@
 新增 2026 年六期 [Copernicus Sentinel-2 L2A](https://registry.opendata.aws/sentinel-2-l2a-cogs/) 真彩色，按楼栋筛选后对临海镇 983 栋、南小吾村 117 栋做了有限调色。「09 · 屋面构件（推演）」可独立隐藏。两地合计 1,046 个体块增加屋脊盖板、压边等推演构件。临海镇 8 个屋面附疑似光伏阵列，组件位置和尺寸仅为示意。可在文本编辑器中打开「屋面调色与推演记录.json」复查各栋用色与屋面命中数。
 
 参考 [Liu 等的 CBRA 2016–2021](https://zenodo.org/records/7861676) 与 [Bin Zhang 的 ChinaPV-10m-2024](https://zenodo.org/records/20179001)，均按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名，已作裁切与交叠统计。10 米色彩样本有混合地物影响。未取得可对应各栋的实拍立面与亚米级影像原片。详见[数据说明及逐栋记录](https://huangyuke914235.github.io/jianmo/sources.html#ninth)。
+
+## 第十版 · 792 处疑点
+
+临海镇 496 处、南小吾村 296 处做了对照检查。758 处按模型空间净空补充了外檐、门窗、墙基或院门细节。「10 · 院门、檐边与立面（推演）」可以整体关闭，编号和构件数收录在文本「疑点构件与观察面.json」中。另有单独的临海镇学校运动场示意和南小吾村 29.2 平方米补建候选。它们不计入既有 20,938 个主体。所有门窗、阵列、院墙及补建位置都可能与当前实景有差异。
+
+本版按非商业科研演示使用。新增 [Zhu 等的 GBA.LoD1](https://huggingface.co/datasets/zhu-xlab/GBA.LoD1)（经 [Taylor Geospatial](https://source.coop/tge-labs/globalbuildingatlas-lod1) 转换，[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）、[Chen 等的 GBHM](https://zenodo.org/records/13285155)、[Meta 与 WRI 的 CHM](https://registry.opendata.aws/dataforgood-fb-forests/)（后两者按 CC BY 4.0 署名）。按场地裁切、统计及三维示意，位置参考射阳县临海镇镇区及五岸片区详细规划草案与经处理的 Copernicus Sentinel 数据。未打包底图切片或实拍。[复核方法和限制](https://huangyuke914235.github.io/jianmo/sources.html#tenth)
