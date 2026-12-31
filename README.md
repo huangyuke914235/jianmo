@@ -41,3 +41,9 @@
 临海镇 496 处、南小吾村 296 处做了对照检查。758 处按模型空间净空补充了外檐、门窗、墙基或院门细节。「10 · 院门、檐边与立面（推演）」可以整体关闭，编号和构件数收录在文本「疑点构件与观察面.json」中。另有单独的临海镇学校运动场示意和南小吾村 29.2 平方米补建候选。它们不计入既有 20,938 个主体。所有门窗、阵列、院墙及补建位置都可能与当前实景有差异。
 
 本版按非商业科研演示使用。新增 [Zhu 等的 GBA.LoD1](https://huggingface.co/datasets/zhu-xlab/GBA.LoD1)（经 [Taylor Geospatial](https://source.coop/tge-labs/globalbuildingatlas-lod1) 转换，[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/)）、[Chen 等的 GBHM](https://zenodo.org/records/13285155)、[Meta 与 WRI 的 CHM](https://registry.opendata.aws/dataforgood-fb-forests/)（后两者按 CC BY 4.0 署名）。按场地裁切、统计及三维示意，位置参考射阳县临海镇镇区及五岸片区详细规划草案与经处理的 Copernicus Sentinel 数据。未打包底图切片或实拍。[复核方法和限制](https://huangyuke914235.github.io/jianmo/sources.html#tenth)
+
+## 第十一版 · 南小吾村 61 院
+
+在南小吾村工程的场景属性中，切换名称以“院落 ”开头的相机可定位全部 61 处。每台相机的自定义属性列出对应的复查说明。新增 3,903 个推演细节。两地共校正 206 组双扇门。未按外部连片轮廓补满院地。
+
+[逐院图册](https://huangyuke914235.github.io/jianmo/courts.html) · [数据来源](https://huangyuke914235.github.io/jianmo/sources.html#eleven)
