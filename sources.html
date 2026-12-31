@@ -23,6 +23,20 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2 id="twelve">第十二版 · 轮廓位置与院落近景</h2>
+<p><a href="courts.html#O-649">打开 61 院图册</a>　<a href="preview/?site=NX&amp;building=O-649&amp;focus=court">O-649</a>　<a href="preview/?site=NX&amp;building=O-638&amp;focus=court">O-638</a>　<a href="preview/数据/南小吾61院配准复核.csv" download>平移试算表</a></p>
+<p>61 处按院心周边建筑重新对位。平移外部轮廓后，17 处合并覆盖低于前版 40% 筛选线，39 处仍达筛选值，5 处没有稳定的平移量。仅供排查。所有原始轮廓、院界、屋顶类型、估高与栅格位置保持不变。</p>
+<section><table><thead><tr><th>模型编号</th><th>院地原位覆盖</th><th>对照层试移</th><th>试算覆盖</th></tr></thead><tbody><tr><td>O-649</td><td>42.0%</td><td>西 5 m、北 1 m</td><td>10.5%</td></tr><tr><td>O-638</td><td>58.8%</td><td>西 4.5 m、北 2 m</td><td>17.7%</td></tr></tbody></table></section>
+<h3>两处为何保留院地</h3>
+<p>两栋的 Overture 来源字段均指向<a href="https://doi.org/10.5281/zenodo.8174931">东亚建筑轮廓</a>，高度及层数字段为空。东亚轮廓和 SinoBF 在两处拓扑一致，不能重复当作独立证据。使用院心外 35 至 150 米的占地轮廓，按 0.5 米步长在东西和南北各 10 米内搜索平移量。以两倍相交面积除以双方占地面积之和衡量吻合程度。对角分区交叉验证要求两次增益都至少 0.03、平移量相差不超过 2.25 米且峰值未落在搜索边缘。</p>
+<p>将半径换为 90、150、230 米，O-649 移后覆盖分别为 13.4%、10.5%、14.6%，O-638 为 24.1%、17.7%、23.0%。再改变步长和外部轮廓面积筛选范围，对两处分别作六次留出试验，结果仍低于筛选线。相邻样本重叠，这些试验只反映敏感性。两处均不能确认漏建，也不能排除料棚或附房。</p>
+<h3>近景细化与限制</h3>
+<p>O-649 的单层院侧门窗按原模型檐下约 2.22 米净高推演，入口朝向与院门对应。O-638 沿用旧开口补窗侧收边、排水管及屋面泛水。两处周围四株树木按旧树高峰值和冠高分布重建，枝叶位置为示意。两地 206 组门楣及门柱进一步细化。第十二版新增 3,661 个推演构件，可切换显示。</p>
+<p>读取<a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/">Copernicus Sentinel-2 L2A</a> 两地各七期红光、近红外和场景分类。仅使用反射率偏移已应用且分类为植被或非植被陆地的有效样点。NDVI 取近红外与红光之差除以两者之和。取样位置为模型中心，两个重点院落取原位外部疑点轮廓中心。10 米混合像元仅用于观察植被变化。20,938 个模型编号中 20,929 个至少有一期合格样点。</p>
+<h3>哪些原片和地面照片还缺失</h3>
+<p>将<a href="https://github.com/reesehammer/umbra-py">Umbra 公开影像索引</a>的 17,321 条和<a href="https://github.com/pmuguda/open-sar-triad">三源雷达影像目录</a>的 15,197 条影像覆盖范围分别与两地研究范围求交，均未找到覆盖。目录可能重叠，数量分开列示。此结果只适用于本次取得的公开索引。</p>
+<p>已查询<a href="https://dataspace.copernicus.eu/">Copernicus Data Space</a> 的补充任务影像目录，按镇、村和两院窗口分别试查光学及雷达，未返回可用单景。<a href="https://www.taibo.cn/newsflashes/30502332">河北省 2026 版地理信息成果报道</a>提到 0.2 米正射及倾斜摄影资料，主要依申请提供。依照<a href="https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=30799A9AF9BFA98E77D21ABC5F0984E2">国家分幅标准</a>试算，两院所在 1∶1 万图幅为 J50G050018，1∶5 千为 J50H099035。编号只作检索提示，不能证明实际库存、年份或获取权限。</p>
+<p>另查<a href="https://www.jzs.gov.cn/columns/3f9fe27a-4e50-4a6c-b9e1-f0fe0e9dc076/202602/13/e9074bff-32c1-4794-a108-c04f857d245c.html">东里庄镇国土空间规划</a>、iNaturalist 与 GBIF 公开照片地理索引。镇域图件和生态观察不足以校核单栋立面。本版没有取得可用于逐栋建模的亚米级原片及真实街景。渲染图为三维模型输出。</p>
 <h2 id="eleven">第十一版 · 南小吾村 61 处院落</h2>
 <p><a href="courts.html#O-649">按院落查看证据</a>　<a href="preview/数据/南小吾村61院.csv" download>下载 61 院复核表</a>　<a href="preview/?site=NX&amp;building=1752779&amp;focus=court">进入三维院落</a></p>
 <p>每院从 GlobalBuildingAtlas（GBA）选取与推演院界相交面积最大的轮廓。与原有模型相交超过 1 m² 才计入跨栋数。55 处牵涉两栋及以上，3 处只覆盖本栋并向院内延伸，1 处连到邻栋。另两处优先查找棚顶、树影及出入口。上述四组互不重复。61 处院界和原有主体均没有实质的面重叠。复核保留现有房界、高度和院界。</p>

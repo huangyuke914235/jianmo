@@ -162,3 +162,9 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 #detail .court11 button#see11{background:#205a49;color:white}
 #detail .info11{font-size:12px;line-height:1.6;padding:9px 0;border-bottom:1px solid #dee5dc}
 #detail .info11 summary{cursor:pointer;color:#175e4c}
+
+#detail .court11 .view12{width:100%;display:block;margin:7px 0 2px;border-radius:5px}
+#detail .court11 #shift12,#detail .court11 #hide12,#detail .switch12{background:#f5fbf8;color:#214b40;border-radius:5px;border:1px solid #bed7cb;padding:5px;cursor:pointer}
+#detail #shift12[aria-pressed=true]{color:#fff;background:#247869}
+#key12{display:block;font-size:11px;padding-bottom:3px}
+#detail #hide12{width:100%}
