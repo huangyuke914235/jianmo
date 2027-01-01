@@ -175,3 +175,5 @@ button.on:hover{color:white;background:#185342}#stage #maplabels{inset:0;z-index
 #detail .test13 em{display:block;margin:0;border-radius:3px;height:6px;background:#327965}#detail .test13 b{text-align:right}
 #detail #core13,#detail .toggle13{font-size:12px;border-radius:5px;padding:6px;background:#eff6f3;color:#114336;border:1px solid #b1c9c3;cursor:pointer;margin:3px 0;width:100%}
 #detail .court11 .toggle13[aria-pressed=true]{display:block;color:white;width:100%;text-align:center;background:#215548}#detail #core13[aria-pressed=true]{color:white;background:#454f9d}#detail .toggle13[aria-pressed=false]{background:#f7f0db}
+
+#detail .toggle14{width:100%;border:1px solid #b6c9c3;padding:6px;cursor:pointer;border-radius:4px;color:#134336;background:#e7f1ed}

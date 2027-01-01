@@ -23,6 +23,19 @@
 <tr><td>几何待核</td><td>54</td><td>1</td></tr>
 <tr><td>中心对照区轮廓</td><td>1,236</td><td>1,572</td></tr>
 </tbody></table><small>按轮廓中心计数。默认隐藏项为疑似冲突，逐栋表只统计原可见体块。GLB 另含候选体块与院落网格。中心对照区为单独的 1.08 × 1.08 公里窗口，含边缘与默认隐藏项。</small></section>
+<h2 id="fourteen">第十四版 · 两地片区对照</h2>
+<p><a href="field.html#1753103">南小吾村相邻模型</a>　<a href="field.html#142423">金海村两窗</a>　<a href="courts.html#O-732">61 院建成面核查</a></p>
+<h3>2018 年的建成面</h3>
+<p>Martino Pesaresi 和 Panagiotis Politis（2023），欧盟联合研究中心 <a href="https://doi.org/10.2905/9F06F36F-4B11-47EC-ABB0-4F8B7B1D72EA">GHS-BUILT-S R2023A</a>，经 <a href="https://registry.opendata.aws/ghs-built-s/">AWS 分发</a>，<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>。本项目按原网格裁切、重投影并以格子与目标交叠面积加权。格值是 100 平方米格网内建成面估值。20,938 个模型中仅 1,138 个含至少一个完整格。61 院均无整格，47 院的每个相交格也触及主体模型。与 CBRA 共享卫星来源，不作独立实测证据。</p>
+<p><a href="preview/数据/LH_GHS2018.csv" download>临海镇逐栋</a>　<a href="preview/数据/NX_GHS2018.csv" download>南小吾村逐栋</a>　<a href="preview/数据/南小吾61院_GHS2018.csv" download>逐院建成面</a></p>
+<h3>原格剖线和卫星观测</h3>
+<p>在本地米制投影中求两模型轮廓或推演院地的最短线段，分别求线段落在 150 米邻域试移的 GBA 主轮廓、六年中至少四年出现的 CBRA 屋面、GBA.Height 估高至少 2.5 米的格子和后两者交集的长度。显示线段经过的其他已有体块。线段不等于道路，估高沿用像元所属值。轮廓、估高及屋面分类署名与条件见<a href="#tenth">第十版</a>和<a href="#ninth">第九版</a>。</p>
+<p>含经裁切、拉伸及指数计算的 2026 年 <a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/">Copernicus Sentinel-2 L2A</a> 数据。两地各取七期，真彩色按红绿蓝 10 米原格显示，植被指数取近红外与红光之差除以两者之和，按 20 米场景分类保留有效陆地格。空白与灰色不代表建筑缺失。<a href="preview/数据/两地七期影像来源.json">日期与波段来源</a>　<a href="preview/数据/南小吾相邻模型剖线.csv" download>38 条线段</a></p>
+<h3>金海南窗、北窗与道路</h3>
+<p>金海村西部居住区域按 CBRA 2016 至 2021 年变化选取 240 米见方的南窗，另取向北 1 千米的等大北窗。分类占比按原格中心统计。排除距模型、候选或原位 GBA 轮廓 5 米以内的格心，在 2020、2021 两年均命中屋面且共边连续至少 20 格的区域画出待查标记。面积为整格面积合计，不能当作漏建面积。七期 NDVI 取各组格心平均位置所在的像元，不能确定地物。<a href="https://zfhcxjsj.yancheng.gov.cn/art/2026/6/24/art_2319_4433804.html">市住建局图集</a>及<a href="#jinhai">既有社区资料</a>未与单栋绑定。<a href="preview/数据/金海村两窗待查区时序.csv" download>四片待查区时序</a></p>
+<p><a href="https://www.jzs.gov.cn/atm/7/20230813111028386.pdf#page=37">晋州公开项目记录</a>未提供可定位到院门的走向。按 Overture 收录的中心线及其上游 <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors，ODbL</a> 核查院心至最近中心线的平面连线，40 院穿过主体或候选，不能据此确认通行或开口朝向。<a href="preview/数据/南小吾61院道路平面核对.csv" download>道路核对</a></p>
+<p>475 个模型院落的 1,900 段墙顶按端点高度布置分块与阴线。金海两窗沿用已有两套冠高栅格，在共同高点及邻近支持范围内避开已有建筑、水面、道路及院地，推演 11 个树冠。没有据此增建房屋或修改估高。新收到的卫星数据不足以辨认门窗，未新增逐栋实拍及亚米级原片。<a href="preview/数据/两地院墙构件.csv" download>院墙构件表</a></p>
+
 <h2 id="thirteen">第十三版 · 逐面细化与三种范围核对</h2>
 <p><a href="courts.html#O-732">查看 O-732</a>　<a href="courts.html#1753103">1753103</a>　<a href="courts.html#O-715">O-715</a>　<a href="preview/数据/两地792处逐面细化.csv" download>两地 792 处明细</a></p>
 <p>依据原始网格和已有颜色，按屋面坡向裁切搭接边，在平顶内部推演接缝，沿旧窗楣下口增加滴水槽。临海镇 496 处、南小吾村 296 处共新增 26,593 件推演构件。O-732 原模型檐下约 2.20 米，院门轴线与立面中心近似重合，依此试排一樘入口和六扇窗，实际开口未知。1753103 和 O-715 只在已有窗楣、窗台可匹配处补窗套。三维页面可单独隐藏本次构件。图册近景为 Blender 渲染。</p>

@@ -62,3 +62,9 @@
 [三档复核图册](https://huangyuke914235.github.io/jianmo/courts.html#O-732) · [金海村参考](https://huangyuke914235.github.io/jianmo/sources.html#jinhai) · [方法与核对表](https://huangyuke914235.github.io/jianmo/sources.html#thirteen)
 
 两地 792 处按原网格新增 26,593 件可切换推演构件。三种配准范围下，23 处院落持续重叠。对原位和 150 米试算共同范围另做完整像元核对，优先复查 O-732、1753103 和 O-715。O-649、O-638 仍未确认附房。没有新增逐栋实拍或可用于重建的亚米级原片，未据此增建或调整估高。图册五幅近景为 Blender 渲染。
+
+## 第十四版 · 片区对照
+
+[南小吾村相邻院落](https://huangyuke914235.github.io/jianmo/field.html#1753103) · [金海村两窗](https://huangyuke914235.github.io/jianmo/field.html#142423) · [数据、署名及许可](https://huangyuke914235.github.io/jianmo/sources.html#fourteen)
+
+两地 20,938 个已有主体按 JRC 2018 年建成面格值加权对照。新增六个窗口的历史分类和 2026 年七期 Copernicus Sentinel-2 真彩色及 NDVI。475 处推演院墙按现有网格细化。未获得足以确认单栋立面的实拍或新增亚米级原片。图上待查区不属于已证实的漏建房屋。限非商业研究。
