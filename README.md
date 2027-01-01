@@ -56,3 +56,9 @@
 ## 第十二版 · 院落与轮廓配准
 
 [两院复核](https://huangyuke914235.github.io/jianmo/courts.html#O-649) 支持对比原位和邻域平移试算。未改动房界、院界或估高。O-649 的开口、O-638 的窗侧收边和两院树木均为推演。逐栋匹配了 1∶1 万检索图幅，并以两地各七期 Sentinel-2 数据核对植被变化。
+
+## 第十三版 · 屋面细化与 61 院对照
+
+[三档复核图册](https://huangyuke914235.github.io/jianmo/courts.html#O-732) · [金海村参考](https://huangyuke914235.github.io/jianmo/sources.html#jinhai) · [方法与核对表](https://huangyuke914235.github.io/jianmo/sources.html#thirteen)
+
+两地 792 处按原网格新增 26,593 件可切换推演构件。三种配准范围下，23 处院落持续重叠。对原位和 150 米试算共同范围另做完整像元核对，优先复查 O-732、1753103 和 O-715。O-649、O-638 仍未确认附房。没有新增逐栋实拍或可用于重建的亚米级原片，未据此增建或调整估高。图册五幅近景为 Blender 渲染。
