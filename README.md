@@ -68,3 +68,9 @@
 [南小吾村相邻院落](https://huangyuke914235.github.io/jianmo/field.html#1753103) · [金海村两窗](https://huangyuke914235.github.io/jianmo/field.html#142423) · [数据、署名及许可](https://huangyuke914235.github.io/jianmo/sources.html#fourteen)
 
 两地 20,938 个已有主体按 JRC 2018 年建成面格值加权对照。新增六个窗口的历史分类和 2026 年七期 Copernicus Sentinel-2 真彩色及 NDVI。475 处推演院墙按现有网格细化。未获得足以确认单栋立面的实拍或新增亚米级原片。图上待查区不属于已证实的漏建房屋。限非商业研究。
+
+## 第十五版 · 片区三维核对
+
+[南小吾村 O-649](https://huangyuke914235.github.io/jianmo/field.html?view=3d#O-649) · [O-638](https://huangyuke914235.github.io/jianmo/field.html?view=3d#O-638) · [临海镇金海村 S2](https://huangyuke914235.github.io/jianmo/field.html?view=3d&mark=S2#142423) · [数据与方法](https://huangyuke914235.github.io/jianmo/sources.html#fifteen)
+
+六个局部模型可在网页直接旋转，叠加七期 Sentinel-2 影像、历史屋面和两种地类，支持平面与三维切换。新增 38 条间隙线、61 处院地和金海村 4 片待查区的道路分类复核。证据不足处保留原有模型，未根据分类图推定院门、补楼或连廊。测得的数值来自模型与分类图，不能当作现场测绘。仅用于非商业教学与研究。
