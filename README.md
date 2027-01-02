@@ -2,6 +2,14 @@
 
 [进入三维预览](https://huangyuke914235.github.io/jianmo/) · [来源与使用条件](https://huangyuke914235.github.io/jianmo/sources.html)
 
+## 六片区快速核对
+
+[下载片区核对.blend](https://raw.githubusercontent.com/huangyuke914235/jianmo/classroom-blender/片区核对.blend)（5.4 MiB） · [网页预览](https://huangyuke914235.github.io/jianmo/field.html?view=3d#O-649) · [第十五版来源、许可与局限](https://huangyuke914235.github.io/jianmo/sources.html#fifteen)
+
+Blender 4.5 LTS。顶部场景菜单可切换南小吾村四处、临海镇金海村两处。在 B 集合切换 SinoLC-1 和 PDLC 地面，C 集合可隐藏平面间隙线、待查区和推测通道。分类来自 Li 等的 SinoLC-1 和 Longxu Yan 的 PDLC 2021，经裁切和重投影，按 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 署名。工程内文本“00 使用说明与数据来源”列有操作方法。保留相交三角面，边缘可能开口或局部越出地面。建筑外观、树冠与院落为推演，用于非商业教学研究。
+
+## 全域工程
+
 | 工程 | 默认相机 | 下载 |
 |---|---|---|
 | 射阳县临海镇 | 河道与桥头 | [LH.blend](https://raw.githubusercontent.com/huangyuke914235/jianmo/classroom-blender/LH.blend) |
